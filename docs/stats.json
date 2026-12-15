@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T23:39-05:00",
+ "generated_at": "2026-12-15T07:21-05:00",
  "accounts": [
   {
    "id": "bluewire",
@@ -9,13 +9,18 @@
    "account": {
     "ok": true,
     "username": "bluewire.ai",
-    "followers": 5,
+    "followers": 6,
     "media_count": 3
    },
    "history": [
     {
      "date": "2026-12-14",
      "followers": 5,
+     "media": 3
+    },
+    {
+     "date": "2026-12-15",
+     "followers": 6,
      "media": 3
     }
    ],
@@ -75,6 +80,14 @@
      "exit": "1",
      "made": 2,
      "error": "API credits ran out"
+    },
+    {
+     "date": "2026-12-15",
+     "started": "Tue Dec 15 07:13:52 EST 2026",
+     "ok": true,
+     "exit": "0",
+     "made": 3,
+     "error": null
     }
    ],
    "posts": [
@@ -175,14 +188,14 @@
      "media_id": "17916819726582835",
      "permalink": "https://www.instagram.com/p/Dg0f_JjjMjY/",
      "published_at": "2026-12-11T14:39:35.898025",
-     "likes": 5,
+     "likes": 6,
      "comments": 0,
      "ig_time": "2026-12-11T19:39:23+0000",
-     "reach": 11,
+     "reach": 12,
      "saved": 0,
      "shares": 0,
-     "views": 14,
-     "total_interactions": 5
+     "views": 20,
+     "total_interactions": 6
     },
     {
      "date": "2026-12-10",
@@ -354,10 +367,10 @@
      "likes": 1,
      "comments": 0,
      "ig_time": "2026-12-14T19:25:09+0000",
-     "reach": 4,
+     "reach": 5,
      "saved": 0,
      "shares": 1,
-     "views": 11,
+     "views": 16,
      "total_interactions": 2
     },
     {
@@ -373,14 +386,56 @@
      "media_id": "17978865606189152",
      "permalink": "https://www.instagram.com/p/Dg8laf8Drdm/",
      "published_at": "2026-12-14T18:00:54.859452",
-     "likes": 1,
+     "likes": 2,
      "comments": 0,
      "ig_time": "2026-12-14T23:00:44+0000",
-     "reach": 2,
+     "reach": 3,
      "saved": 0,
      "shares": 0,
-     "views": 3,
-     "total_interactions": 1
+     "views": 9,
+     "total_interactions": 2
+    },
+    {
+     "date": "2026-12-15",
+     "post": "post_01",
+     "status": "approved",
+     "headline": "AI VIKING SONGS ARE SPREADING ON TIKTOK AND SPOTIFY, AND HISTORIANS SAY THEY ECHO IMAGERY WHITE SUPREMACISTS HAVE USED",
+     "score": 8,
+     "source": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
+     "verdict": "PASS",
+     "review_summary": "The headlines and caption match the TechCrunch article on numbers, names and attributions, and the hedges (\"may pull\", \"historians say\") survive. Only low-severity wording nits remain, and the post can be published as is.",
+     "issues_fixed": 6,
+     "media_id": null,
+     "permalink": null,
+     "published_at": null
+    },
+    {
+     "date": "2026-12-15",
+     "post": "post_02",
+     "status": "blocked",
+     "headline": "PEOPLE ARE USING AI TO HACK THEIR CAMERAS, AND NOW FUJIFILM IS WARNING THEM IT COULD BREAK THEM FOR GOOD",
+     "score": 8,
+     "source": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+     "verdict": "BLOCK",
+     "review_summary": "The facts match the source. A few wording fixes are needed: the \"earlier this month\" timing will go stale, the \"can cause damage\" hedge should be \"may\", and \"wipe\" overstates the source's \"corrupted or lost\". I couldn't run a web search here, so I didn't check whether the story is still current.",
+     "issues_fixed": 8,
+     "media_id": null,
+     "permalink": null,
+     "published_at": null
+    },
+    {
+     "date": "2026-12-15",
+     "post": "post_03",
+     "status": "blocked",
+     "headline": "META REPORTEDLY PLANNED TO BUY AND SCAN UP TO 20 MILLION BOOKS TO AVOID PIRACY CONCERNS, POTENTIALLY DESTROYING THEM IN THE PROCESS",
+     "score": 8,
+     "source": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+     "verdict": "BLOCK",
+     "review_summary": "The facts, hedges and format hold up. Two headlines say slightly more than the source does: slide 1 implies the books were destroyed, and slide 4 turns a staffer's remark into a stated fact. Both need small wording fixes.",
+     "issues_fixed": 9,
+     "media_id": null,
+     "permalink": null,
+     "published_at": null
     }
    ]
   }
