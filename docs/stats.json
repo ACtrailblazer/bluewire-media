@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T08:00-05:00",
+ "generated_at": "2026-12-15T12:00-05:00",
  "accounts": [
   {
    "id": "bluewire",
@@ -10,7 +10,11 @@
     "ok": true,
     "username": "bluewire.ai",
     "followers": 6,
-    "media_count": 4
+    "media_count": 3,
+    "notes": [
+     "insights: Unsupported get request. Object with ID '18146507680619142' does not exist, cannot be loaded due to missing permissions,",
+     "post fields: Unsupported get request. Object with ID '18146507680619142' does not exist, cannot be loaded due to missing permissions,"
+    ]
    },
    "history": [
     {
@@ -21,7 +25,7 @@
     {
      "date": "2026-12-15",
      "followers": 6,
-     "media": 4
+     "media": 3
     }
    ],
    "runs": [
@@ -407,15 +411,7 @@
      "issues_fixed": 6,
      "media_id": "18146507680619142",
      "permalink": "https://www.instagram.com/p/Dg-FjQoGpIC/",
-     "published_at": "2026-12-15T08:00:59.569809",
-     "likes": 0,
-     "comments": 0,
-     "ig_time": "2026-12-15T13:00:48+0000",
-     "reach": 0,
-     "saved": 0,
-     "shares": 0,
-     "views": 0,
-     "total_interactions": 0
+     "published_at": "2026-12-15T08:00:59.569809"
     },
     {
      "date": "2026-12-15",
