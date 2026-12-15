@@ -123,7 +123,7 @@ function render(){
   const eng=pub.map(p=>(p.likes||0)+(p.comments||0)), avg=pub.length?Math.round(eng.reduce((s,v)=>s+v,0)/pub.length):null;
   $('headline').textContent=`${a.handle}: ${fmt(pub.length)} posts live, ${passed.length} of ${reviewed.length} drafts approved`;
   $('updated').textContent=`${a.platform==='instagram'?'Instagram':a.platform} · updated ${DATA.generated_at.replace('T',' ')}`;
-  const k=[[fmt(f1),'Followers'+(f0!=null?` (${f1-f0>=0?'+':''}${f1-f0} since ${hist[0].date})`:'')],[fmt(pub.length),'Posts published'],[reviewed.length?Math.round(100*passed.length/reviewed.length)+'%':'–','Reviewer approval rate'],[fmt(avg),'Avg likes + comments / post']];
+  const k=[[fmt(f1),'Followers'+(f0!=null?` (${f1-f0>=0?'+':''}${f1-f0} since ${hist[0].date})`:'')],[fmt(pub.length),'Posts published'],[reviewed.length?Math.round(100*passed.length/reviewed.length)+'%':'–','Reviewer approval rate'],(pub.some(p=>p.reach!=null)?[fmt(Math.round(pub.reduce((s,p)=>s+(p.reach||0),0)/pub.length)),'Avg reach / post']:[fmt(avg),'Avg likes + comments / post'])];
   $('kpis').innerHTML=k.map(([v,l])=>`<div class="kpi"><b>${esc(v)}</b><span>${esc(l)}</span></div>`).join('');
   drawGrowth(a);
 
@@ -133,7 +133,7 @@ function render(){
   $('pipeNote').textContent=lastRun?(lastRun.ok?`Last run ${lastRun.date}: OK, ${lastRun.made} posts made.`:`Last run ${lastRun.date} failed: ${lastRun.error||'see the log on the Mac'}.`):'No runs yet.';
   $('posts').innerHTML=posts.slice().reverse().slice(0,15).map(p=>`<tr><td>${esc(p.date)}</td><td class="h">${esc(p.headline)}</td><td><span class="chip ${esc(p.status)}">${esc(p.status)}</span></td><td class="note">${esc(p.review_summary)}</td><td>${p.permalink?`<a href="${esc(p.permalink)}">View post</a>`:p.source?`<a href="${esc(p.source)}">Source</a>`:''}</td></tr>`).join('');
 
-  bars($('eng'),pub.slice().reverse().slice(0,12).map(p=>({l:p.headline,v:(p.likes||0)+(p.comments||0)+(p.saved||0)+(p.shares||0)})));
+  bars($('eng'),pub.slice().reverse().slice(0,12).map(p=>({l:(p.reach!=null?`${fmt(p.views)} views · ${fmt(p.reach)} reached · `:'')+p.headline,v:(p.likes||0)+(p.comments||0)+(p.saved||0)+(p.shares||0)})));
   $('engNote').textContent='Likes + comments'+(pub.some(p=>p.saved!=null)?' + saves + shares':'')+' per post, newest first.'+((ig.notes||[]).some(n=>n.startsWith('insights'))?' Reach, saves and shares need the instagram_manage_insights permission on the Meta app.':'');
   const hrs={};for(const p of pub){const t=p.ig_time||p.published_at;if(!t)continue;const hr=new Date(t).getHours();(hrs[hr]=hrs[hr]||[]).push((p.likes||0)+(p.comments||0))}
   bars($('hours'),Object.keys(hrs).sort((x,y)=>x-y).map(h=>({l:`${(h%12)||12} ${h<12?'AM':'PM'} (${hrs[h].length} posts)`,v:Math.round(hrs[h].reduce((s,v)=>s+v,0)/hrs[h].length)})));
