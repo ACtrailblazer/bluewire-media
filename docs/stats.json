@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T07:21-05:00",
+ "generated_at": "2026-12-15T08:00-05:00",
  "accounts": [
   {
    "id": "bluewire",
@@ -10,7 +10,7 @@
     "ok": true,
     "username": "bluewire.ai",
     "followers": 6,
-    "media_count": 3
+    "media_count": 4
    },
    "history": [
     {
@@ -21,7 +21,7 @@
     {
      "date": "2026-12-15",
      "followers": 6,
-     "media": 3
+     "media": 4
     }
    ],
    "runs": [
@@ -398,16 +398,24 @@
     {
      "date": "2026-12-15",
      "post": "post_01",
-     "status": "approved",
+     "status": "published",
      "headline": "AI VIKING SONGS ARE SPREADING ON TIKTOK AND SPOTIFY, AND HISTORIANS SAY THEY ECHO IMAGERY WHITE SUPREMACISTS HAVE USED",
      "score": 8,
      "source": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
      "verdict": "PASS",
      "review_summary": "The headlines and caption match the TechCrunch article on numbers, names and attributions, and the hedges (\"may pull\", \"historians say\") survive. Only low-severity wording nits remain, and the post can be published as is.",
      "issues_fixed": 6,
-     "media_id": null,
-     "permalink": null,
-     "published_at": null
+     "media_id": "18146507680619142",
+     "permalink": "https://www.instagram.com/p/Dg-FjQoGpIC/",
+     "published_at": "2026-12-15T08:00:59.569809",
+     "likes": 0,
+     "comments": 0,
+     "ig_time": "2026-12-15T13:00:48+0000",
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "views": 0,
+     "total_interactions": 0
     },
     {
      "date": "2026-12-15",
