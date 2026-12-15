@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T23:20-05:00",
+ "generated_at": "2026-12-14T23:39-05:00",
  "accounts": [
   {
    "id": "bluewire",
@@ -10,10 +10,7 @@
     "ok": true,
     "username": "bluewire.ai",
     "followers": 5,
-    "media_count": 3,
-    "notes": [
-     "insights: (#10) Application does not have permission for this action"
-    ]
+    "media_count": 3
    },
    "history": [
     {
@@ -180,7 +177,12 @@
      "published_at": "2026-12-11T14:39:35.898025",
      "likes": 5,
      "comments": 0,
-     "ig_time": "2026-12-11T19:39:23+0000"
+     "ig_time": "2026-12-11T19:39:23+0000",
+     "reach": 11,
+     "saved": 0,
+     "shares": 0,
+     "views": 14,
+     "total_interactions": 5
     },
     {
      "date": "2026-12-10",
@@ -351,7 +353,12 @@
      "published_at": "2026-12-14T14:25:21.415945",
      "likes": 1,
      "comments": 0,
-     "ig_time": "2026-12-14T19:25:09+0000"
+     "ig_time": "2026-12-14T19:25:09+0000",
+     "reach": 4,
+     "saved": 0,
+     "shares": 1,
+     "views": 11,
+     "total_interactions": 2
     },
     {
      "date": "2026-12-14",
@@ -368,7 +375,12 @@
      "published_at": "2026-12-14T18:00:54.859452",
      "likes": 1,
      "comments": 0,
-     "ig_time": "2026-12-14T23:00:44+0000"
+     "ig_time": "2026-12-14T23:00:44+0000",
+     "reach": 2,
+     "saved": 0,
+     "shares": 0,
+     "views": 3,
+     "total_interactions": 1
     }
    ]
   }
