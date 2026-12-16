@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T17:00-05:00",
+ "generated_at": "2026-12-16T07:27-05:00",
  "accounts": [
   {
    "id": "bluewire",
@@ -24,6 +24,11 @@
     },
     {
      "date": "2026-12-15",
+     "followers": 6,
+     "media": 3
+    },
+    {
+     "date": "2026-12-16",
      "followers": 6,
      "media": 3
     }
@@ -91,6 +96,14 @@
      "ok": true,
      "exit": "0",
      "made": 3,
+     "error": null
+    },
+    {
+     "date": "2026-12-16",
+     "started": "Wed Dec 16 07:00:00 EST 2026",
+     "ok": true,
+     "exit": "0",
+     "made": 2,
      "error": null
     }
    ],
@@ -198,7 +211,7 @@
      "reach": 12,
      "saved": 0,
      "shares": 0,
-     "views": 20,
+     "views": 21,
      "total_interactions": 6
     },
     {
@@ -371,10 +384,10 @@
      "likes": 1,
      "comments": 0,
      "ig_time": "2026-12-14T19:25:09+0000",
-     "reach": 5,
+     "reach": 6,
      "saved": 0,
      "shares": 1,
-     "views": 16,
+     "views": 18,
      "total_interactions": 2
     },
     {
@@ -393,10 +406,10 @@
      "likes": 2,
      "comments": 0,
      "ig_time": "2026-12-14T23:00:44+0000",
-     "reach": 3,
+     "reach": 4,
      "saved": 0,
      "shares": 0,
-     "views": 9,
+     "views": 11,
      "total_interactions": 2
     },
     {
@@ -437,6 +450,34 @@
      "verdict": "BLOCK",
      "review_summary": "The facts, hedges and format hold up. Two headlines say slightly more than the source does: slide 1 implies the books were destroyed, and slide 4 turns a staffer's remark into a stated fact. Both need small wording fixes.",
      "issues_fixed": 9,
+     "media_id": null,
+     "permalink": null,
+     "published_at": null
+    },
+    {
+     "date": "2026-12-16",
+     "post": "post_01",
+     "status": "approved",
+     "headline": "ALLSTATE TOLD EMPLOYEES ITS OUTAGE WAS \"NECESSARY.\" NOW IT BELIEVES AI-DRIVEN CYBERATTACKS CAUSED IT",
+     "score": 7,
+     "source": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+     "verdict": "PASS",
+     "review_summary": "Every claim in the headlines and caption matches the TechCrunch source, and the hedges (\"reportedly\", \"believes\", \"says\") are kept. The format is correct, and the only issue is a low-severity wording nit on slide 2.",
+     "issues_fixed": 6,
+     "media_id": null,
+     "permalink": null,
+     "published_at": null
+    },
+    {
+     "date": "2026-12-16",
+     "post": "post_02",
+     "status": "approved",
+     "headline": "THIS STARTUP BUILT A HOME ROBOT THAT CAN'T DO CHORES YET. IT'S BETTING ON CUTE TO SELL FOR $20,000",
+     "score": 7,
+     "source": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+     "verdict": "PASS",
+     "review_summary": "Every number, name and hedge in the headlines and caption matches the TechCrunch source: $20,000, 2028 delivery, 67% for Figure's bed-making, Neo not shipped as of May, and beta tests in employee homes in mid-2027. The format requirements are met. The only notes are low-severity.",
+     "issues_fixed": 13,
      "media_id": null,
      "permalink": null,
      "published_at": null
