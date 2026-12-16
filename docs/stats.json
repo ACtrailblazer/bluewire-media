@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T07:27-05:00",
+ "generated_at": "2026-12-16T08:01-05:00",
  "accounts": [
   {
    "id": "bluewire",
@@ -10,7 +10,7 @@
     "ok": true,
     "username": "bluewire.ai",
     "followers": 6,
-    "media_count": 3,
+    "media_count": 4,
     "notes": [
      "insights: Unsupported get request. Object with ID '18146507680619142' does not exist, cannot be loaded due to missing permissions,",
      "post fields: Unsupported get request. Object with ID '18146507680619142' does not exist, cannot be loaded due to missing permissions,"
@@ -30,7 +30,7 @@
     {
      "date": "2026-12-16",
      "followers": 6,
-     "media": 3
+     "media": 4
     }
    ],
    "runs": [
@@ -457,16 +457,24 @@
     {
      "date": "2026-12-16",
      "post": "post_01",
-     "status": "approved",
+     "status": "published",
      "headline": "ALLSTATE TOLD EMPLOYEES ITS OUTAGE WAS \"NECESSARY.\" NOW IT BELIEVES AI-DRIVEN CYBERATTACKS CAUSED IT",
      "score": 7,
      "source": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
      "verdict": "PASS",
      "review_summary": "Every claim in the headlines and caption matches the TechCrunch source, and the hedges (\"reportedly\", \"believes\", \"says\") are kept. The format is correct, and the only issue is a low-severity wording nit on slide 2.",
      "issues_fixed": 6,
-     "media_id": null,
-     "permalink": null,
-     "published_at": null
+     "media_id": "18133285378868318",
+     "permalink": "https://www.instagram.com/p/DhAqV25lhZc/",
+     "published_at": "2026-12-16T08:01:03.315823",
+     "likes": 0,
+     "comments": 0,
+     "ig_time": "2026-12-16T13:00:45+0000",
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "views": 0,
+     "total_interactions": 0
     },
     {
      "date": "2026-12-16",
