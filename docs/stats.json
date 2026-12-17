@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T17:00-05:00",
+ "generated_at": "2026-12-17T07:06-05:00",
  "accounts": [
   {
    "id": "bluewire",
@@ -9,7 +9,7 @@
    "account": {
     "ok": true,
     "username": "bluewire.ai",
-    "followers": 6,
+    "followers": 7,
     "media_count": 5,
     "notes": [
      "insights: Unsupported get request. Object with ID '18146507680619142' does not exist, cannot be loaded due to missing permissions,",
@@ -30,6 +30,11 @@
     {
      "date": "2026-12-16",
      "followers": 6,
+     "media": 5
+    },
+    {
+     "date": "2026-12-17",
+     "followers": 7,
      "media": 5
     }
    ],
@@ -104,6 +109,14 @@
      "ok": true,
      "exit": "0",
      "made": 2,
+     "error": null
+    },
+    {
+     "date": "2026-12-17",
+     "started": "Thu Dec 17 07:00:05 EST 2026",
+     "ok": true,
+     "exit": "0",
+     "made": 3,
      "error": null
     }
    ],
@@ -211,7 +224,7 @@
      "reach": 12,
      "saved": 0,
      "shares": 0,
-     "views": 21,
+     "views": 23,
      "total_interactions": 6
     },
     {
@@ -384,10 +397,10 @@
      "likes": 1,
      "comments": 0,
      "ig_time": "2026-12-14T19:25:09+0000",
-     "reach": 6,
+     "reach": 7,
      "saved": 0,
      "shares": 1,
-     "views": 18,
+     "views": 21,
      "total_interactions": 2
     },
     {
@@ -406,10 +419,10 @@
      "likes": 2,
      "comments": 0,
      "ig_time": "2026-12-14T23:00:44+0000",
-     "reach": 4,
+     "reach": 6,
      "saved": 0,
      "shares": 0,
-     "views": 11,
+     "views": 13,
      "total_interactions": 2
     },
     {
@@ -470,10 +483,10 @@
      "likes": 1,
      "comments": 0,
      "ig_time": "2026-12-16T13:00:45+0000",
-     "reach": 3,
+     "reach": 5,
      "saved": 0,
      "shares": 0,
-     "views": 9,
+     "views": 12,
      "total_interactions": 1
     },
     {
@@ -492,11 +505,53 @@
      "likes": 1,
      "comments": 0,
      "ig_time": "2026-12-16T17:00:45+0000",
-     "reach": 3,
+     "reach": 5,
      "saved": 0,
      "shares": 0,
-     "views": 7,
+     "views": 12,
      "total_interactions": 1
+    },
+    {
+     "date": "2026-12-17",
+     "post": "post_01",
+     "status": "approved",
+     "headline": "NVIDIA'S CEO LOST HIS JOB AMID AN ALLEGED SPY AFFAIR SCANDAL. THEN TRUMP STEPPED IN FOR HIM",
+     "score": 8,
+     "source": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+     "verdict": "PASS",
+     "review_summary": "Every claim in the headlines and caption matches the TechCrunch timeline. The hedges survive ('reportedly', 'U.S. officials believe', 'alleged'), and the format requirements are met. Only optional low-severity wording points remain. I did not run a web check. The source was published yesterday, and ",
+     "issues_fixed": 9,
+     "media_id": null,
+     "permalink": null,
+     "published_at": null
+    },
+    {
+     "date": "2026-12-17",
+     "post": "post_02",
+     "status": "approved",
+     "headline": "GOOGLE SAID AI AND SEARCH COULDN'T BE SEPARATED. THEN, AFTER A $1 BILLION FTC SETTLEMENT, IT AGREED TO LET SCHOOLS SWITCH AI OFF",
+     "score": 8,
+     "source": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+     "verdict": "PASS",
+     "review_summary": "All headlines and the caption match the TechCrunch source. The Reuters attribution on the record claim is kept, and the 'was expected to be filed' wording is still correct on Dec 17. The format checks pass.",
+     "issues_fixed": 6,
+     "media_id": null,
+     "permalink": null,
+     "published_at": null
+    },
+    {
+     "date": "2026-12-17",
+     "post": "post_03",
+     "status": "approved",
+     "headline": "AI WAS SUPPOSED TO DO OUR SHOPPING. UBER SAYS AGENTS BOOKED JUST FOUR RIDES IN Q3",
+     "score": 8,
+     "source": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+     "verdict": "PASS",
+     "review_summary": "All headlines and caption claims match the source: the Uber figures, the Amazon, bank and airline blocking, the Altman quote and the killed checkout, Walmart's 40%, Shopify's 2.6x, UST's estimate and the 6%. The format is correct and nothing in the wording will be wrong by posting time.",
+     "issues_fixed": 7,
+     "media_id": null,
+     "permalink": null,
+     "published_at": null
     }
    ]
   }
