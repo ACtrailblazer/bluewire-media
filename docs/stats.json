@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T12:01-05:00",
+ "generated_at": "2026-12-17T17:00-05:00",
  "accounts": [
   {
    "id": "bluewire",
@@ -9,8 +9,8 @@
    "account": {
     "ok": true,
     "username": "bluewire.ai",
-    "followers": 7,
-    "media_count": 7,
+    "followers": 8,
+    "media_count": 9,
     "notes": [
      "insights: Unsupported get request. Object with ID '18146507680619142' does not exist, cannot be loaded due to missing permissions,",
      "post fields: Unsupported get request. Object with ID '18146507680619142' does not exist, cannot be loaded due to missing permissions,"
@@ -34,8 +34,8 @@
     },
     {
      "date": "2026-12-17",
-     "followers": 7,
-     "media": 7
+     "followers": 8,
+     "media": 9
     }
    ],
    "runs": [
@@ -221,10 +221,10 @@
      "likes": 6,
      "comments": 0,
      "ig_time": "2026-12-11T19:39:23+0000",
-     "reach": 13,
+     "reach": 14,
      "saved": 0,
      "shares": 0,
-     "views": 24,
+     "views": 25,
      "total_interactions": 6
     },
     {
@@ -397,10 +397,10 @@
      "likes": 1,
      "comments": 0,
      "ig_time": "2026-12-14T19:25:09+0000",
-     "reach": 8,
+     "reach": 9,
      "saved": 0,
      "shares": 1,
-     "views": 22,
+     "views": 23,
      "total_interactions": 2
     },
     {
@@ -527,10 +527,10 @@
      "likes": 1,
      "comments": 0,
      "ig_time": "2026-12-17T13:00:49+0000",
-     "reach": 3,
+     "reach": 4,
      "saved": 0,
      "shares": 0,
-     "views": 11,
+     "views": 16,
      "total_interactions": 1
     },
     {
@@ -546,28 +546,36 @@
      "media_id": "17962038036335571",
      "permalink": "https://www.instagram.com/p/DhDqmY2gEVC/",
      "published_at": "2026-12-17T12:01:01.012163",
-     "likes": 0,
+     "likes": 1,
      "comments": 0,
      "ig_time": "2026-12-17T17:00:45+0000",
-     "reach": 0,
+     "reach": 3,
      "saved": 0,
      "shares": 0,
-     "views": 0,
-     "total_interactions": 0
+     "views": 14,
+     "total_interactions": 1
     },
     {
      "date": "2026-12-17",
      "post": "post_03",
-     "status": "approved",
+     "status": "published",
      "headline": "AI WAS SUPPOSED TO DO OUR SHOPPING. UBER SAYS AGENTS BOOKED JUST FOUR RIDES IN Q3",
      "score": 8,
      "source": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
      "verdict": "PASS",
      "review_summary": "All headlines and caption claims match the source: the Uber figures, the Amazon, bank and airline blocking, the Altman quote and the killed checkout, Walmart's 40%, Shopify's 2.6x, UST's estimate and the 6%. The format is correct and nothing in the wording will be wrong by posting time.",
      "issues_fixed": 7,
-     "media_id": null,
-     "permalink": null,
-     "published_at": null
+     "media_id": "17927682087224630",
+     "permalink": "https://www.instagram.com/p/DhEM7h9pdgu/",
+     "published_at": "2026-12-17T17:00:56.707719",
+     "likes": 0,
+     "comments": 0,
+     "ig_time": "2026-12-17T22:00:44+0000",
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "views": 0,
+     "total_interactions": 0
     }
    ]
   }
