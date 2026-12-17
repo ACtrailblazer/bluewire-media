@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T07:06-05:00",
+ "generated_at": "2026-12-17T08:01-05:00",
  "accounts": [
   {
    "id": "bluewire",
@@ -10,7 +10,7 @@
     "ok": true,
     "username": "bluewire.ai",
     "followers": 7,
-    "media_count": 5,
+    "media_count": 6,
     "notes": [
      "insights: Unsupported get request. Object with ID '18146507680619142' does not exist, cannot be loaded due to missing permissions,",
      "post fields: Unsupported get request. Object with ID '18146507680619142' does not exist, cannot be loaded due to missing permissions,"
@@ -35,7 +35,7 @@
     {
      "date": "2026-12-17",
      "followers": 7,
-     "media": 5
+     "media": 6
     }
    ],
    "runs": [
@@ -514,16 +514,24 @@
     {
      "date": "2026-12-17",
      "post": "post_01",
-     "status": "approved",
+     "status": "published",
      "headline": "NVIDIA'S CEO LOST HIS JOB AMID AN ALLEGED SPY AFFAIR SCANDAL. THEN TRUMP STEPPED IN FOR HIM",
      "score": 8,
      "source": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
      "verdict": "PASS",
      "review_summary": "Every claim in the headlines and caption matches the TechCrunch timeline. The hedges survive ('reportedly', 'U.S. officials believe', 'alleged'), and the format requirements are met. Only optional low-severity wording points remain. I did not run a web check. The source was published yesterday, and ",
      "issues_fixed": 9,
-     "media_id": null,
-     "permalink": null,
-     "published_at": null
+     "media_id": "18136601161696905",
+     "permalink": "https://www.instagram.com/p/DhDPJFZJbMk/",
+     "published_at": "2026-12-17T08:01:01.858810",
+     "likes": 0,
+     "comments": 0,
+     "ig_time": "2026-12-17T13:00:49+0000",
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "views": 0,
+     "total_interactions": 0
     },
     {
      "date": "2026-12-17",
