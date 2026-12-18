@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T07:07-05:00",
+ "generated_at": "2026-12-18T08:00-05:00",
  "accounts": [
   {
    "id": "bluewire",
@@ -10,7 +10,7 @@
     "ok": true,
     "username": "bluewire.ai",
     "followers": 8,
-    "media_count": 9,
+    "media_count": 10,
     "notes": [
      "insights: Unsupported get request. Object with ID '18146507680619142' does not exist, cannot be loaded due to missing permissions,",
      "post fields: Unsupported get request. Object with ID '18146507680619142' does not exist, cannot be loaded due to missing permissions,"
@@ -40,7 +40,7 @@
     {
      "date": "2026-12-18",
      "followers": 8,
-     "media": 9
+     "media": 10
     }
    ],
    "runs": [
@@ -593,16 +593,24 @@
     {
      "date": "2026-12-18",
      "post": "post_01",
-     "status": "approved",
+     "status": "published",
      "headline": "PEOPLE SAY OPENAI'S NEW GPT-6.3 ASTRA CAN READ LIPS, GUESS PASSWORDS AND REBUILD SHREDDED DOCUMENTS. THE VERGE TESTED IT",
      "score": 9,
      "source": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
      "verdict": "PASS",
      "review_summary": "The headlines and caption match the source. Hedges and attributions are kept, and the numbers (51.7M views, about 90 minutes, 20 minutes, four documents) are correct. The format requirements are met, and only trivial style notes remain.",
      "issues_fixed": 6,
-     "media_id": null,
-     "permalink": null,
-     "published_at": null
+     "media_id": "17926597260530148",
+     "permalink": "https://www.instagram.com/p/DhFz7nzFIqS/",
+     "published_at": "2026-12-18T08:00:56.817399",
+     "likes": 0,
+     "comments": 0,
+     "ig_time": "2026-12-18T13:00:45+0000",
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "views": 0,
+     "total_interactions": 0
     },
     {
      "date": "2026-12-18",
