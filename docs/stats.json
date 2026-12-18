@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T12:01-05:00",
+ "generated_at": "2026-12-18T17:01-05:00",
  "accounts": [
   {
    "id": "bluewire",
@@ -10,7 +10,7 @@
     "ok": true,
     "username": "bluewire.ai",
     "followers": 8,
-    "media_count": 11,
+    "media_count": 12,
     "notes": [
      "insights: Unsupported get request. Object with ID '18146507680619142' does not exist, cannot be loaded due to missing permissions,",
      "post fields: Unsupported get request. Object with ID '18146507680619142' does not exist, cannot be loaded due to missing permissions,"
@@ -40,7 +40,7 @@
     {
      "date": "2026-12-18",
      "followers": 8,
-     "media": 11
+     "media": 12
     }
    ],
    "runs": [
@@ -521,7 +521,7 @@
      "reach": 5,
      "saved": 0,
      "shares": 0,
-     "views": 12,
+     "views": 13,
      "total_interactions": 1
     },
     {
@@ -543,7 +543,7 @@
      "reach": 5,
      "saved": 0,
      "shares": 0,
-     "views": 17,
+     "views": 18,
      "total_interactions": 1
     },
     {
@@ -565,7 +565,7 @@
      "reach": 3,
      "saved": 0,
      "shares": 0,
-     "views": 14,
+     "views": 16,
      "total_interactions": 1
     },
     {
@@ -587,7 +587,7 @@
      "reach": 4,
      "saved": 0,
      "shares": 0,
-     "views": 15,
+     "views": 16,
      "total_interactions": 2
     },
     {
@@ -606,10 +606,10 @@
      "likes": 1,
      "comments": 0,
      "ig_time": "2026-12-18T13:00:45+0000",
-     "reach": 3,
+     "reach": 4,
      "saved": 0,
      "shares": 0,
-     "views": 6,
+     "views": 10,
      "total_interactions": 1
     },
     {
@@ -625,28 +625,36 @@
      "media_id": "18646290283026580",
      "permalink": "https://www.instagram.com/p/DhGPZe6Dozh/",
      "published_at": "2026-12-18T12:01:00.793166",
-     "likes": 0,
+     "likes": 2,
      "comments": 0,
      "ig_time": "2026-12-18T17:00:46+0000",
-     "reach": 0,
+     "reach": 3,
      "saved": 0,
      "shares": 0,
-     "views": 0,
-     "total_interactions": 0
+     "views": 10,
+     "total_interactions": 2
     },
     {
      "date": "2026-12-18",
      "post": "post_03",
-     "status": "approved",
+     "status": "published",
      "headline": "CLAUDE CAN NOW TYPE FOR YOU IN ALMOST ANY APP. JUST HOLD A SHORTCUT AND TALK",
      "score": 7,
      "source": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
      "verdict": "PASS",
      "review_summary": "Mostly accurate, but slide 2 attributes 'inside email drafts and websites' loosely, slide 3 is slightly muddled, and slide 5 and the caption drop hedges or details from the source (live translation platform and plans, 'dictation' scope).",
      "issues_fixed": 9,
-     "media_id": null,
-     "permalink": null,
-     "published_at": null
+     "media_id": "18107151413392290",
+     "permalink": "https://www.instagram.com/p/DhGxulPFJg_/",
+     "published_at": "2026-12-18T17:01:02.074687",
+     "likes": 0,
+     "comments": 0,
+     "ig_time": "2026-12-18T22:00:50+0000",
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "views": 0,
+     "total_interactions": 0
     }
    ]
   }
