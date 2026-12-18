@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T08:00-05:00",
+ "generated_at": "2026-12-18T12:01-05:00",
  "accounts": [
   {
    "id": "bluewire",
@@ -10,7 +10,7 @@
     "ok": true,
     "username": "bluewire.ai",
     "followers": 8,
-    "media_count": 10,
+    "media_count": 11,
     "notes": [
      "insights: Unsupported get request. Object with ID '18146507680619142' does not exist, cannot be loaded due to missing permissions,",
      "post fields: Unsupported get request. Object with ID '18146507680619142' does not exist, cannot be loaded due to missing permissions,"
@@ -40,7 +40,7 @@
     {
      "date": "2026-12-18",
      "followers": 8,
-     "media": 10
+     "media": 11
     }
    ],
    "runs": [
@@ -603,28 +603,36 @@
      "media_id": "17926597260530148",
      "permalink": "https://www.instagram.com/p/DhFz7nzFIqS/",
      "published_at": "2026-12-18T08:00:56.817399",
-     "likes": 0,
+     "likes": 1,
      "comments": 0,
      "ig_time": "2026-12-18T13:00:45+0000",
-     "reach": 0,
+     "reach": 3,
      "saved": 0,
      "shares": 0,
-     "views": 0,
-     "total_interactions": 0
+     "views": 6,
+     "total_interactions": 1
     },
     {
      "date": "2026-12-18",
      "post": "post_02",
-     "status": "approved",
+     "status": "published",
      "headline": "BOTS NOW OUTNUMBER HUMANS ON THE INTERNET FOR THE FIRST TIME. CLOUDFLARE SAYS ABOUT 3 IN 5 REQUESTS ARE NOT PEOPLE",
      "score": 8,
      "source": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
      "verdict": "PASS",
      "review_summary": "The headlines and caption match the source on numbers, names, dates and attribution. The only notes are minor style points, and the format requirements are met.",
      "issues_fixed": 8,
-     "media_id": null,
-     "permalink": null,
-     "published_at": null
+     "media_id": "18646290283026580",
+     "permalink": "https://www.instagram.com/p/DhGPZe6Dozh/",
+     "published_at": "2026-12-18T12:01:00.793166",
+     "likes": 0,
+     "comments": 0,
+     "ig_time": "2026-12-18T17:00:46+0000",
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "views": 0,
+     "total_interactions": 0
     },
     {
      "date": "2026-12-18",
