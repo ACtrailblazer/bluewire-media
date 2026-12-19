@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T07:12-05:00",
+ "generated_at": "2026-12-19T08:00-05:00",
  "accounts": [
   {
    "id": "bluewire",
@@ -10,7 +10,7 @@
     "ok": true,
     "username": "bluewire.ai",
     "followers": 8,
-    "media_count": 12,
+    "media_count": 13,
     "notes": [
      "insights: Unsupported get request. Object with ID '18146507680619142' does not exist, cannot be loaded due to missing permissions,",
      "post fields: Unsupported get request. Object with ID '18146507680619142' does not exist, cannot be loaded due to missing permissions,"
@@ -45,7 +45,7 @@
     {
      "date": "2026-12-19",
      "followers": 8,
-     "media": 12
+     "media": 13
     }
    ],
    "runs": [
@@ -672,16 +672,24 @@
     {
      "date": "2026-12-19",
      "post": "post_01",
-     "status": "approved",
+     "status": "published",
      "headline": "GOOGLE SAID AI CAN'T BE SWITCHED OFF IN SEARCH. NOW IT'S ALLOWING IT FOR SCHOOLS",
      "score": 8,
      "source": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
      "verdict": "PASS",
      "review_summary": "Every claim in the headlines and caption matches the TechCrunch source, and the hedges and attributions (\"the EFF says\", \"will let\") are kept. The format is correct, with a Source line, the sign-off and 5 hashtags. There is no stale time wording.",
      "issues_fixed": 4,
-     "media_id": null,
-     "permalink": null,
-     "published_at": null
+     "media_id": "18038078798887079",
+     "permalink": "https://www.instagram.com/p/DhIYuJIpLGX/",
+     "published_at": "2026-12-19T08:00:55.798746",
+     "likes": 0,
+     "comments": 0,
+     "ig_time": "2026-12-19T13:00:44+0000",
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "views": 0,
+     "total_interactions": 0
     },
     {
      "date": "2026-12-19",
