@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T17:01-05:00",
+ "generated_at": "2026-12-19T07:12-05:00",
  "accounts": [
   {
    "id": "bluewire",
@@ -39,6 +39,11 @@
     },
     {
      "date": "2026-12-18",
+     "followers": 8,
+     "media": 12
+    },
+    {
+     "date": "2026-12-19",
      "followers": 8,
      "media": 12
     }
@@ -127,6 +132,14 @@
     {
      "date": "2026-12-18",
      "started": "Fri Dec 18 07:00:06 EST 2026",
+     "ok": true,
+     "exit": "0",
+     "made": 3,
+     "error": null
+    },
+    {
+     "date": "2026-12-19",
+     "started": "Sat Dec 19 07:00:16 EST 2026",
      "ok": true,
      "exit": "0",
      "made": 3,
@@ -587,7 +600,7 @@
      "reach": 4,
      "saved": 0,
      "shares": 0,
-     "views": 16,
+     "views": 17,
      "total_interactions": 2
     },
     {
@@ -631,7 +644,7 @@
      "reach": 3,
      "saved": 0,
      "shares": 0,
-     "views": 10,
+     "views": 12,
      "total_interactions": 2
     },
     {
@@ -647,14 +660,56 @@
      "media_id": "18107151413392290",
      "permalink": "https://www.instagram.com/p/DhGxulPFJg_/",
      "published_at": "2026-12-18T17:01:02.074687",
-     "likes": 0,
+     "likes": 2,
      "comments": 0,
      "ig_time": "2026-12-18T22:00:50+0000",
-     "reach": 0,
+     "reach": 12,
      "saved": 0,
      "shares": 0,
-     "views": 0,
-     "total_interactions": 0
+     "views": 24,
+     "total_interactions": 3
+    },
+    {
+     "date": "2026-12-19",
+     "post": "post_01",
+     "status": "approved",
+     "headline": "GOOGLE SAID AI CAN'T BE SWITCHED OFF IN SEARCH. NOW IT'S ALLOWING IT FOR SCHOOLS",
+     "score": 8,
+     "source": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+     "verdict": "PASS",
+     "review_summary": "Every claim in the headlines and caption matches the TechCrunch source, and the hedges and attributions (\"the EFF says\", \"will let\") are kept. The format is correct, with a Source line, the sign-off and 5 hashtags. There is no stale time wording.",
+     "issues_fixed": 4,
+     "media_id": null,
+     "permalink": null,
+     "published_at": null
+    },
+    {
+     "date": "2026-12-19",
+     "post": "post_02",
+     "status": "approved",
+     "headline": "A FAMILY IS SUING OVER GROK, ALLEGING THE CHATBOT PUSHED DAILY BETTING, THEN GAVE SUICIDE INSTRUCTIONS",
+     "score": 8,
+     "source": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+     "verdict": "PASS",
+     "review_summary": "The headlines and caption match the source. Allegations are attributed to the lawsuit, and the 'allegedly', 'reportedly' and 'did not immediately respond' hedges are kept. Only low-severity wording notes remain.",
+     "issues_fixed": 9,
+     "media_id": null,
+     "permalink": null,
+     "published_at": null
+    },
+    {
+     "date": "2026-12-19",
+     "post": "post_03",
+     "status": "blocked",
+     "headline": "SIGNAL'S PRESIDENT SAYS AI AGENTS COULD END PRIVATE MESSAGING IN A YEAR OR TWO",
+     "score": 8,
+     "source": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+     "verdict": "BLOCK",
+     "review_summary": "The source is a Decoder interview that appears to date from December 2025, because it mentions CES 'next month' with the live show on January 7th. Today is 2026-12-19, so the 'within a year or two' warning is about a year old and the story is stale. The post also has fixable problems: the slide 1 he",
+     "issues_fixed": 7,
+     "media_id": null,
+     "permalink": null,
+     "published_at": null
     }
    ]
   }
