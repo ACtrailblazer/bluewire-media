@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T12:06-05:00",
+ "generated_at": "2026-12-20T17:02-05:00",
  "accounts": [
   {
    "id": "bluewire",
@@ -9,8 +9,8 @@
    "account": {
     "ok": true,
     "username": "bluewire.ai",
-    "followers": 8,
-    "media_count": 14,
+    "followers": 9,
+    "media_count": 15,
     "notes": [
      "insights: Unsupported get request. Object with ID '18127824476083064' does not exist, cannot be loaded due to missing permissions,",
      "insights: Unsupported get request. Object with ID '18146507680619142' does not exist, cannot be loaded due to missing permissions,",
@@ -51,8 +51,8 @@
     },
     {
      "date": "2026-12-20",
-     "followers": 8,
-     "media": 14
+     "followers": 9,
+     "media": 15
     }
    ],
    "runs": [
@@ -737,16 +737,24 @@
     {
      "date": "2026-12-20",
      "post": "post_01",
-     "status": "approved",
+     "status": "published",
      "headline": "OPENAI SAYS ITS AI SOLVED A MATH PROBLEM THAT STUMPED HUMANS FOR 60 YEARS. IT'S THE THIRD MILLION-DOLLAR PUZZLE AI HAS CLAIMED",
      "score": 9,
      "source": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
      "verdict": "PASS",
      "review_summary": "Every claim in the headlines and caption matches the source, and the hedges (says, claimed, not verified, unclear) are kept. The format is correct. The only issue is a low-severity wording point on slide 5.",
      "issues_fixed": 4,
-     "media_id": null,
-     "permalink": null,
-     "published_at": null
+     "media_id": "18068878547799188",
+     "permalink": "https://www.instagram.com/p/DhL7eq4lY9X/",
+     "published_at": "2026-12-20T17:02:21.382649",
+     "likes": 0,
+     "comments": 0,
+     "ig_time": "2026-12-20T22:02:09+0000",
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "views": 0,
+     "total_interactions": 0
     },
     {
      "date": "2026-12-20",
