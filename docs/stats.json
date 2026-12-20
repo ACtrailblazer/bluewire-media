@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T08:34-05:00",
+ "generated_at": "2026-12-20T12:06-05:00",
  "accounts": [
   {
    "id": "bluewire",
@@ -10,9 +10,8 @@
     "ok": true,
     "username": "bluewire.ai",
     "followers": 8,
-    "media_count": 13,
+    "media_count": 14,
     "notes": [
-     "insights: HTTPSConnectionPool(host='graph.facebook.com', port=443): Read timed out. (read timeout=30)",
      "insights: Unsupported get request. Object with ID '18127824476083064' does not exist, cannot be loaded due to missing permissions,",
      "insights: Unsupported get request. Object with ID '18146507680619142' does not exist, cannot be loaded due to missing permissions,",
      "post fields: Unsupported get request. Object with ID '18127824476083064' does not exist, cannot be loaded due to missing permissions,",
@@ -53,7 +52,7 @@
     {
      "date": "2026-12-20",
      "followers": 8,
-     "media": 13
+     "media": 14
     }
    ],
    "runs": [
@@ -438,7 +437,12 @@
      "published_at": "2026-12-14T14:25:21.415945",
      "likes": 1,
      "comments": 0,
-     "ig_time": "2026-12-14T19:25:09+0000"
+     "ig_time": "2026-12-14T19:25:09+0000",
+     "reach": 10,
+     "saved": 0,
+     "shares": 1,
+     "views": 25,
+     "total_interactions": 2
     },
     {
      "date": "2026-12-14",
