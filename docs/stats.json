@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T17:00-05:00",
+ "generated_at": "2026-12-20T08:02-05:00",
  "accounts": [
   {
    "id": "bluewire",
@@ -46,6 +46,11 @@
     },
     {
      "date": "2026-12-19",
+     "followers": 8,
+     "media": 13
+    },
+    {
+     "date": "2026-12-20",
      "followers": 8,
      "media": 13
     }
@@ -145,6 +150,14 @@
      "ok": true,
      "exit": "0",
      "made": 3,
+     "error": null
+    },
+    {
+     "date": "2026-12-20",
+     "started": "Sun Dec 20 07:39:09 EST 2026",
+     "ok": false,
+     "exit": null,
+     "made": 1,
      "error": null
     }
    ],
@@ -665,10 +678,10 @@
      "likes": 2,
      "comments": 0,
      "ig_time": "2026-12-18T22:00:50+0000",
-     "reach": 16,
+     "reach": 22,
      "saved": 0,
      "shares": 0,
-     "views": 30,
+     "views": 41,
      "total_interactions": 3
     },
     {
@@ -717,6 +730,20 @@
      "verdict": "BLOCK",
      "review_summary": "The source is a Decoder interview that appears to date from December 2025, because it mentions CES 'next month' with the live show on January 7th. Today is 2026-12-19, so the 'within a year or two' warning is about a year old and the story is stale. The post also has fixable problems: the slide 1 he",
      "issues_fixed": 7,
+     "media_id": null,
+     "permalink": null,
+     "published_at": null
+    },
+    {
+     "date": "2026-12-20",
+     "post": "post_01",
+     "status": "unreviewed",
+     "headline": "",
+     "score": null,
+     "source": "",
+     "verdict": null,
+     "review_summary": "",
+     "issues_fixed": 0,
      "media_id": null,
      "permalink": null,
      "published_at": null
