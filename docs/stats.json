@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T08:02-05:00",
+ "generated_at": "2026-12-20T08:34-05:00",
  "accounts": [
   {
    "id": "bluewire",
@@ -12,6 +12,7 @@
     "followers": 8,
     "media_count": 13,
     "notes": [
+     "insights: HTTPSConnectionPool(host='graph.facebook.com', port=443): Read timed out. (read timeout=30)",
      "insights: Unsupported get request. Object with ID '18127824476083064' does not exist, cannot be loaded due to missing permissions,",
      "insights: Unsupported get request. Object with ID '18146507680619142' does not exist, cannot be loaded due to missing permissions,",
      "post fields: Unsupported get request. Object with ID '18127824476083064' does not exist, cannot be loaded due to missing permissions,",
@@ -155,9 +156,9 @@
     {
      "date": "2026-12-20",
      "started": "Sun Dec 20 07:39:09 EST 2026",
-     "ok": false,
-     "exit": null,
-     "made": 1,
+     "ok": true,
+     "exit": "0",
+     "made": 3,
      "error": null
     }
    ],
@@ -437,12 +438,7 @@
      "published_at": "2026-12-14T14:25:21.415945",
      "likes": 1,
      "comments": 0,
-     "ig_time": "2026-12-14T19:25:09+0000",
-     "reach": 10,
-     "saved": 0,
-     "shares": 1,
-     "views": 25,
-     "total_interactions": 2
+     "ig_time": "2026-12-14T19:25:09+0000"
     },
     {
      "date": "2026-12-14",
@@ -737,13 +733,41 @@
     {
      "date": "2026-12-20",
      "post": "post_01",
-     "status": "unreviewed",
-     "headline": "",
-     "score": null,
-     "source": "",
-     "verdict": null,
-     "review_summary": "",
-     "issues_fixed": 0,
+     "status": "approved",
+     "headline": "OPENAI SAYS ITS AI SOLVED A MATH PROBLEM THAT STUMPED HUMANS FOR 60 YEARS. IT'S THE THIRD MILLION-DOLLAR PUZZLE AI HAS CLAIMED",
+     "score": 9,
+     "source": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+     "verdict": "PASS",
+     "review_summary": "Every claim in the headlines and caption matches the source, and the hedges (says, claimed, not verified, unclear) are kept. The format is correct. The only issue is a low-severity wording point on slide 5.",
+     "issues_fixed": 4,
+     "media_id": null,
+     "permalink": null,
+     "published_at": null
+    },
+    {
+     "date": "2026-12-20",
+     "post": "post_02",
+     "status": "approved",
+     "headline": "EPIC GAMES' COO SAYS A SMALL TEAM COULD BUILD A GTA-STYLE GAME WITH AI IN 3 TO 4 MONTHS",
+     "score": 8,
+     "source": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+     "verdict": "PASS",
+     "review_summary": "The headlines and caption match the source. Vogel's claims are attributed to him, and The Verge's opinions are labeled as opinion. Only minor, optional wording points remain.",
+     "issues_fixed": 9,
+     "media_id": null,
+     "permalink": null,
+     "published_at": null
+    },
+    {
+     "date": "2026-12-20",
+     "post": "post_03",
+     "status": "approved",
+     "headline": "CHATGPT CAN NOW SEE THROUGH YOUR PHONE CAMERA. POINT IT AT A MENU OR AN APPLIANCE PART AND IT TALKS YOU THROUGH IT",
+     "score": 8,
+     "source": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+     "verdict": "PASS",
+     "review_summary": "The headlines and caption match the TechCrunch source on the model name, plan tiers, 15 voices, languages, API availability and the device-camera caveat. Hedges are kept ('OpenAI says', 'if it has a camera'). The caption format is correct, with no freshness problems.",
+     "issues_fixed": 10,
      "media_id": null,
      "permalink": null,
      "published_at": null
