@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T12:02-05:00",
+ "generated_at": "2026-12-21T17:01-05:00",
  "accounts": [
   {
    "id": "bluewire",
@@ -12,6 +12,7 @@
     "followers": 9,
     "media_count": 15,
     "notes": [
+     "insights: ('Connection aborted.', ConnectionResetError(54, 'Connection reset by peer'))",
      "insights: Unsupported get request. Object with ID '18127824476083064' does not exist, cannot be loaded due to missing permissions,",
      "insights: Unsupported get request. Object with ID '18146507680619142' does not exist, cannot be loaded due to missing permissions,",
      "post fields: Unsupported get request. Object with ID '18127824476083064' does not exist, cannot be loaded due to missing permissions,",
@@ -472,12 +473,7 @@
      "published_at": "2026-12-14T18:00:54.859452",
      "likes": 2,
      "comments": 0,
-     "ig_time": "2026-12-14T23:00:44+0000",
-     "reach": 6,
-     "saved": 0,
-     "shares": 0,
-     "views": 13,
-     "total_interactions": 2
+     "ig_time": "2026-12-14T23:00:44+0000"
     },
     {
      "date": "2026-12-15",
@@ -691,10 +687,10 @@
      "likes": 2,
      "comments": 0,
      "ig_time": "2026-12-18T22:00:50+0000",
-     "reach": 23,
+     "reach": 24,
      "saved": 0,
      "shares": 0,
-     "views": 43,
+     "views": 44,
      "total_interactions": 3
     },
     {
