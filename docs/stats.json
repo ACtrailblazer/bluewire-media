@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T08:53-05:00",
+ "generated_at": "2026-12-21T12:02-05:00",
  "accounts": [
   {
    "id": "bluewire",
@@ -12,10 +12,8 @@
     "followers": 9,
     "media_count": 15,
     "notes": [
-     "insights: HTTPSConnectionPool(host='graph.facebook.com', port=443): Read timed out. (read timeout=30)",
      "insights: Unsupported get request. Object with ID '18127824476083064' does not exist, cannot be loaded due to missing permissions,",
      "insights: Unsupported get request. Object with ID '18146507680619142' does not exist, cannot be loaded due to missing permissions,",
-     "post fields: HTTPSConnectionPool(host='graph.facebook.com', port=443): Read timed out. (read timeout=30)",
      "post fields: Unsupported get request. Object with ID '18127824476083064' does not exist, cannot be loaded due to missing permissions,",
      "post fields: Unsupported get request. Object with ID '18146507680619142' does not exist, cannot be loaded due to missing permissions,"
     ]
@@ -538,7 +536,12 @@
      "published_at": "2026-12-16T08:01:03.315823",
      "likes": 1,
      "comments": 0,
-     "ig_time": "2026-12-16T13:00:45+0000"
+     "ig_time": "2026-12-16T13:00:45+0000",
+     "reach": 5,
+     "saved": 0,
+     "shares": 0,
+     "views": 12,
+     "total_interactions": 1
     },
     {
      "date": "2026-12-16",
@@ -622,7 +625,7 @@
      "likes": 2,
      "comments": 0,
      "ig_time": "2026-12-17T22:00:44+0000",
-     "reach": 4,
+     "reach": 5,
      "saved": 0,
      "shares": 0,
      "views": 18,
@@ -644,7 +647,7 @@
      "likes": 1,
      "comments": 0,
      "ig_time": "2026-12-18T13:00:45+0000",
-     "reach": 4,
+     "reach": 5,
      "saved": 0,
      "shares": 0,
      "views": 11,
@@ -688,10 +691,10 @@
      "likes": 2,
      "comments": 0,
      "ig_time": "2026-12-18T22:00:50+0000",
-     "reach": 22,
+     "reach": 23,
      "saved": 0,
      "shares": 0,
-     "views": 41,
+     "views": 43,
      "total_interactions": 3
     },
     {
@@ -707,6 +710,9 @@
      "media_id": "18038078798887079",
      "permalink": "https://www.instagram.com/p/DhIYuJIpLGX/",
      "published_at": "2026-12-19T08:00:55.798746",
+     "likes": 1,
+     "comments": 0,
+     "ig_time": "2026-12-19T13:00:44+0000",
      "reach": 5,
      "saved": 0,
      "shares": 0,
