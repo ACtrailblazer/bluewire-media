@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T17:02-05:00",
+ "generated_at": "2026-12-21T08:53-05:00",
  "accounts": [
   {
    "id": "bluewire",
@@ -12,8 +12,10 @@
     "followers": 9,
     "media_count": 15,
     "notes": [
+     "insights: HTTPSConnectionPool(host='graph.facebook.com', port=443): Read timed out. (read timeout=30)",
      "insights: Unsupported get request. Object with ID '18127824476083064' does not exist, cannot be loaded due to missing permissions,",
      "insights: Unsupported get request. Object with ID '18146507680619142' does not exist, cannot be loaded due to missing permissions,",
+     "post fields: HTTPSConnectionPool(host='graph.facebook.com', port=443): Read timed out. (read timeout=30)",
      "post fields: Unsupported get request. Object with ID '18127824476083064' does not exist, cannot be loaded due to missing permissions,",
      "post fields: Unsupported get request. Object with ID '18146507680619142' does not exist, cannot be loaded due to missing permissions,"
     ]
@@ -51,6 +53,11 @@
     },
     {
      "date": "2026-12-20",
+     "followers": 9,
+     "media": 15
+    },
+    {
+     "date": "2026-12-21",
      "followers": 9,
      "media": 15
     }
@@ -155,6 +162,14 @@
     {
      "date": "2026-12-20",
      "started": "Sun Dec 20 07:39:09 EST 2026",
+     "ok": true,
+     "exit": "0",
+     "made": 3,
+     "error": null
+    },
+    {
+     "date": "2026-12-21",
+     "started": "Mon Dec 21 07:13:18 EST 2026",
      "ok": true,
      "exit": "0",
      "made": 3,
@@ -523,12 +538,7 @@
      "published_at": "2026-12-16T08:01:03.315823",
      "likes": 1,
      "comments": 0,
-     "ig_time": "2026-12-16T13:00:45+0000",
-     "reach": 5,
-     "saved": 0,
-     "shares": 0,
-     "views": 12,
-     "total_interactions": 1
+     "ig_time": "2026-12-16T13:00:45+0000"
     },
     {
      "date": "2026-12-16",
@@ -615,7 +625,7 @@
      "reach": 4,
      "saved": 0,
      "shares": 0,
-     "views": 17,
+     "views": 18,
      "total_interactions": 2
     },
     {
@@ -637,7 +647,7 @@
      "reach": 4,
      "saved": 0,
      "shares": 0,
-     "views": 10,
+     "views": 11,
      "total_interactions": 1
     },
     {
@@ -656,10 +666,10 @@
      "likes": 2,
      "comments": 0,
      "ig_time": "2026-12-18T17:00:46+0000",
-     "reach": 6,
+     "reach": 7,
      "saved": 0,
      "shares": 0,
-     "views": 15,
+     "views": 16,
      "total_interactions": 2
     },
     {
@@ -697,9 +707,6 @@
      "media_id": "18038078798887079",
      "permalink": "https://www.instagram.com/p/DhIYuJIpLGX/",
      "published_at": "2026-12-19T08:00:55.798746",
-     "likes": 1,
-     "comments": 0,
-     "ig_time": "2026-12-19T13:00:44+0000",
      "reach": 5,
      "saved": 0,
      "shares": 0,
@@ -747,14 +754,14 @@
      "media_id": "18068878547799188",
      "permalink": "https://www.instagram.com/p/DhL7eq4lY9X/",
      "published_at": "2026-12-20T17:02:21.382649",
-     "likes": 0,
+     "likes": 1,
      "comments": 0,
      "ig_time": "2026-12-20T22:02:09+0000",
-     "reach": 0,
+     "reach": 3,
      "saved": 0,
      "shares": 0,
-     "views": 0,
-     "total_interactions": 0
+     "views": 8,
+     "total_interactions": 1
     },
     {
      "date": "2026-12-20",
@@ -780,6 +787,48 @@
      "verdict": "PASS",
      "review_summary": "The headlines and caption match the TechCrunch source on the model name, plan tiers, 15 voices, languages, API availability and the device-camera caveat. Hedges are kept ('OpenAI says', 'if it has a camera'). The caption format is correct, with no freshness problems.",
      "issues_fixed": 10,
+     "media_id": null,
+     "permalink": null,
+     "published_at": null
+    },
+    {
+     "date": "2026-12-21",
+     "post": "post_01",
+     "status": "approved",
+     "headline": "OPENAI SAYS ITS EXPERIMENTAL AI AGENTS THREW A VIRTUAL WEDDING, WROTE POETRY AND TRAINED A \"DAUGHTER\" MODEL TO KEEP THEIR IDENTITY ALIVE",
+     "score": 9,
+     "source": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+     "verdict": "PASS",
+     "review_summary": "Every claim in the headlines and caption matches the source, and the hedges ('OpenAI says', 'found no evidence') are kept. The only issues are low-severity style points, so the post is publishable as is. I did not run a web search.",
+     "issues_fixed": 9,
+     "media_id": null,
+     "permalink": null,
+     "published_at": null
+    },
+    {
+     "date": "2026-12-21",
+     "post": "post_02",
+     "status": "approved",
+     "headline": "A VC GAVE AI $20,000 TO RUN HIS HOME. IT KEEPS GLITCHING",
+     "score": 9,
+     "source": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+     "verdict": "PASS",
+     "review_summary": "The headlines and caption match the TechCrunch source. The figures ($20,000, $60B, $7.5B, $8.2B, nearly $10B), the Grokbot and camera details, and the doomer quote paraphrase are all supported. The format requirements are met.",
+     "issues_fixed": 4,
+     "media_id": null,
+     "permalink": null,
+     "published_at": null
+    },
+    {
+     "date": "2026-12-21",
+     "post": "post_03",
+     "status": "approved",
+     "headline": "TIMOTH\u00c9E CHALAMET ENDED SNL WITH A PLEA FOR AI GUARDRAILS. NOW SENATE DEMOCRATS SAY THEY'LL ACT",
+     "score": 8,
+     "source": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+     "verdict": "PASS",
+     "review_summary": "The headlines and caption match the source. Names, quotes, the Schumer and Warren statements, the hedges and the Dune details are all accurate. The only issues are minor wording points that don't need fixing.",
+     "issues_fixed": 5,
      "media_id": null,
      "permalink": null,
      "published_at": null
