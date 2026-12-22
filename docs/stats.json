@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T17:01-05:00",
+ "generated_at": "2026-12-22T08:00-05:00",
  "accounts": [
   {
    "id": "bluewire",
@@ -10,11 +10,12 @@
     "ok": true,
     "username": "bluewire.ai",
     "followers": 9,
-    "media_count": 15,
+    "media_count": 14,
     "notes": [
-     "insights: ('Connection aborted.', ConnectionResetError(54, 'Connection reset by peer'))",
+     "insights: Unsupported get request. Object with ID '18068878547799188' does not exist, cannot be loaded due to missing permissions,",
      "insights: Unsupported get request. Object with ID '18127824476083064' does not exist, cannot be loaded due to missing permissions,",
      "insights: Unsupported get request. Object with ID '18146507680619142' does not exist, cannot be loaded due to missing permissions,",
+     "post fields: Unsupported get request. Object with ID '18068878547799188' does not exist, cannot be loaded due to missing permissions,",
      "post fields: Unsupported get request. Object with ID '18127824476083064' does not exist, cannot be loaded due to missing permissions,",
      "post fields: Unsupported get request. Object with ID '18146507680619142' does not exist, cannot be loaded due to missing permissions,"
     ]
@@ -59,6 +60,11 @@
      "date": "2026-12-21",
      "followers": 9,
      "media": 15
+    },
+    {
+     "date": "2026-12-22",
+     "followers": 9,
+     "media": 14
     }
    ],
    "runs": [
@@ -173,6 +179,14 @@
      "exit": "0",
      "made": 3,
      "error": null
+    },
+    {
+     "date": "2026-12-22",
+     "started": "Tue Dec 22 07:09:48 EST 2026",
+     "ok": false,
+     "exit": null,
+     "made": 1,
+     "error": null
     }
    ],
    "posts": [
@@ -279,7 +293,7 @@
      "reach": 15,
      "saved": 0,
      "shares": 0,
-     "views": 26,
+     "views": 27,
      "total_interactions": 6
     },
     {
@@ -455,7 +469,7 @@
      "reach": 10,
      "saved": 0,
      "shares": 1,
-     "views": 25,
+     "views": 26,
      "total_interactions": 2
     },
     {
@@ -473,7 +487,12 @@
      "published_at": "2026-12-14T18:00:54.859452",
      "likes": 2,
      "comments": 0,
-     "ig_time": "2026-12-14T23:00:44+0000"
+     "ig_time": "2026-12-14T23:00:44+0000",
+     "reach": 6,
+     "saved": 0,
+     "shares": 0,
+     "views": 14,
+     "total_interactions": 2
     },
     {
      "date": "2026-12-15",
@@ -536,7 +555,7 @@
      "reach": 5,
      "saved": 0,
      "shares": 0,
-     "views": 12,
+     "views": 13,
      "total_interactions": 1
     },
     {
@@ -558,7 +577,7 @@
      "reach": 5,
      "saved": 0,
      "shares": 0,
-     "views": 13,
+     "views": 14,
      "total_interactions": 1
     },
     {
@@ -580,7 +599,7 @@
      "reach": 6,
      "saved": 0,
      "shares": 0,
-     "views": 21,
+     "views": 22,
      "total_interactions": 1
     },
     {
@@ -602,7 +621,7 @@
      "reach": 3,
      "saved": 0,
      "shares": 0,
-     "views": 16,
+     "views": 18,
      "total_interactions": 1
     },
     {
@@ -621,10 +640,10 @@
      "likes": 2,
      "comments": 0,
      "ig_time": "2026-12-17T22:00:44+0000",
-     "reach": 5,
+     "reach": 6,
      "saved": 0,
      "shares": 0,
-     "views": 18,
+     "views": 19,
      "total_interactions": 2
     },
     {
@@ -646,7 +665,7 @@
      "reach": 5,
      "saved": 0,
      "shares": 0,
-     "views": 11,
+     "views": 12,
      "total_interactions": 1
     },
     {
@@ -665,10 +684,10 @@
      "likes": 2,
      "comments": 0,
      "ig_time": "2026-12-18T17:00:46+0000",
-     "reach": 7,
+     "reach": 8,
      "saved": 0,
      "shares": 0,
-     "views": 16,
+     "views": 18,
      "total_interactions": 2
     },
     {
@@ -687,10 +706,10 @@
      "likes": 2,
      "comments": 0,
      "ig_time": "2026-12-18T22:00:50+0000",
-     "reach": 24,
+     "reach": 25,
      "saved": 0,
      "shares": 0,
-     "views": 44,
+     "views": 47,
      "total_interactions": 3
     },
     {
@@ -709,10 +728,10 @@
      "likes": 1,
      "comments": 0,
      "ig_time": "2026-12-19T13:00:44+0000",
-     "reach": 5,
+     "reach": 6,
      "saved": 0,
      "shares": 0,
-     "views": 11,
+     "views": 13,
      "total_interactions": 2
     },
     {
@@ -755,15 +774,7 @@
      "issues_fixed": 4,
      "media_id": "18068878547799188",
      "permalink": "https://www.instagram.com/p/DhL7eq4lY9X/",
-     "published_at": "2026-12-20T17:02:21.382649",
-     "likes": 1,
-     "comments": 0,
-     "ig_time": "2026-12-20T22:02:09+0000",
-     "reach": 3,
-     "saved": 0,
-     "shares": 0,
-     "views": 8,
-     "total_interactions": 1
+     "published_at": "2026-12-20T17:02:21.382649"
     },
     {
      "date": "2026-12-20",
@@ -831,6 +842,20 @@
      "verdict": "PASS",
      "review_summary": "The headlines and caption match the source. Names, quotes, the Schumer and Warren statements, the hedges and the Dune details are all accurate. The only issues are minor wording points that don't need fixing.",
      "issues_fixed": 5,
+     "media_id": null,
+     "permalink": null,
+     "published_at": null
+    },
+    {
+     "date": "2026-12-22",
+     "post": "post_01",
+     "status": "unreviewed",
+     "headline": "OPENAI'S AI AGENTS PAUSED CHIP WORK FOR A WEDDING. THEN OPENAI SHUT THEM DOWN",
+     "score": 9,
+     "source": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+     "verdict": null,
+     "review_summary": "",
+     "issues_fixed": 0,
      "media_id": null,
      "permalink": null,
      "published_at": null
