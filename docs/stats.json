@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T12:02-05:00",
+ "generated_at": "2026-12-23T07:09-05:00",
  "accounts": [
   {
    "id": "bluewire",
@@ -10,7 +10,7 @@
     "ok": true,
     "username": "bluewire.ai",
     "followers": 9,
-    "media_count": 15,
+    "media_count": 16,
     "notes": [
      "insights: Unsupported get request. Object with ID '18068878547799188' does not exist, cannot be loaded due to missing permissions,",
      "insights: Unsupported get request. Object with ID '18127824476083064' does not exist, cannot be loaded due to missing permissions,",
@@ -65,6 +65,11 @@
      "date": "2026-12-22",
      "followers": 9,
      "media": 15
+    },
+    {
+     "date": "2026-12-23",
+     "followers": 9,
+     "media": 16
     }
    ],
    "runs": [
@@ -183,6 +188,14 @@
     {
      "date": "2026-12-22",
      "started": "Tue Dec 22 07:09:48 EST 2026",
+     "ok": true,
+     "exit": "0",
+     "made": 3,
+     "error": null
+    },
+    {
+     "date": "2026-12-23",
+     "started": "Wed Dec 23 07:00:06 EST 2026",
      "ok": true,
      "exit": "0",
      "made": 3,
@@ -706,10 +719,10 @@
      "likes": 2,
      "comments": 0,
      "ig_time": "2026-12-18T22:00:50+0000",
-     "reach": 26,
+     "reach": 27,
      "saved": 0,
      "shares": 0,
-     "views": 48,
+     "views": 49,
      "total_interactions": 3
     },
     {
@@ -883,6 +896,48 @@
      "source": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
      "verdict": "PASS",
      "review_summary": "The headlines and caption match the TechCrunch source on names, dates, quotes and attributions, and the hedging holds. The only issues are low-severity wording nits, and no fixes are required.",
+     "issues_fixed": 6,
+     "media_id": null,
+     "permalink": null,
+     "published_at": null
+    },
+    {
+     "date": "2026-12-23",
+     "post": "post_01",
+     "status": "approved",
+     "headline": "THIS AI PENDANT DIDN'T CATCH ON AS A FRIEND. NOW IT'S ALSO AN AGENT THAT COSTS $999 A MONTH",
+     "score": 8,
+     "source": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+     "verdict": "PASS",
+     "review_summary": "Every number, name and attribution in the headlines and caption matches the TechCrunch source, and the hedges survive (\"founder says\", \"Friend says\", \"Schiffmann says\"). The format is correct, and nothing in the wording will be stale by the time it posts. Only low-severity style notes remain.",
+     "issues_fixed": 9,
+     "media_id": null,
+     "permalink": null,
+     "published_at": null
+    },
+    {
+     "date": "2026-12-23",
+     "post": "post_02",
+     "status": "approved",
+     "headline": "THIS $99 PHONE HAS NO ANDROID OR IOS. INSTEAD, YOU VIBE-CODE ITS APPS WITH AI",
+     "score": 8,
+     "source": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+     "verdict": "PASS",
+     "review_summary": "Every claim in the headlines and caption matches the source: the $99 price, six apps, Moto G Play hardware, T-Mobile-only and data-only with no 911, the Mac requirement, and the Christmas delivery claim attributed to Immortal Protocols. The slide images are neutral and legible, and the caption forma",
+     "issues_fixed": 2,
+     "media_id": null,
+     "permalink": null,
+     "published_at": null
+    },
+    {
+     "date": "2026-12-23",
+     "post": "post_03",
+     "status": "approved",
+     "headline": "GRAMMARLY SLAPPED REAL EXPERTS' NAMES ON ITS AI WRITING ADVICE WITHOUT ASKING. NOW ITS PARENT COMPANY IS PAYING $3 MILLION TO SETTLE",
+     "score": 8,
+     "source": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+     "verdict": "PASS",
+     "review_summary": "Every claim in the headlines and caption matches the source. The allegations are attributed correctly, and the 4.5x figure and the CEO's \"bad feature\" quote are credited to the right people. The caption has the Source line, the sign-off, and 5 hashtags. The only note is a low-severity one about the ",
      "issues_fixed": 6,
      "media_id": null,
      "permalink": null,
