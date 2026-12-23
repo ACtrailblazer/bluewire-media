@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T10:01-05:00",
+ "generated_at": "2026-12-23T12:00-05:00",
  "accounts": [
   {
    "id": "bluewire",
@@ -10,7 +10,7 @@
     "ok": true,
     "username": "bluewire.ai",
     "followers": 9,
-    "media_count": 17,
+    "media_count": 18,
     "notes": [
      "insights: Unsupported get request. Object with ID '18068878547799188' does not exist, cannot be loaded due to missing permissions,",
      "insights: Unsupported get request. Object with ID '18127824476083064' does not exist, cannot be loaded due to missing permissions,",
@@ -69,7 +69,7 @@
     {
      "date": "2026-12-23",
      "followers": 9,
-     "media": 17
+     "media": 18
     }
    ],
    "runs": [
