@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T17:01-05:00",
+ "generated_at": "2026-12-24T07:31-05:00",
  "accounts": [
   {
    "id": "bluewire",
@@ -68,6 +68,11 @@
     },
     {
      "date": "2026-12-23",
+     "followers": 9,
+     "media": 19
+    },
+    {
+     "date": "2026-12-24",
      "followers": 9,
      "media": 19
     }
@@ -196,6 +201,14 @@
     {
      "date": "2026-12-23",
      "started": "Wed Dec 23 07:00:06 EST 2026",
+     "ok": true,
+     "exit": "0",
+     "made": 3,
+     "error": null
+    },
+    {
+     "date": "2026-12-24",
+     "started": "Thu Dec 24 07:08:48 EST 2026",
      "ok": true,
      "exit": "0",
      "made": 3,
@@ -719,10 +732,10 @@
      "likes": 2,
      "comments": 0,
      "ig_time": "2026-12-18T22:00:50+0000",
-     "reach": 27,
+     "reach": 28,
      "saved": 0,
      "shares": 0,
-     "views": 49,
+     "views": 50,
      "total_interactions": 3
     },
     {
@@ -939,10 +952,10 @@
      "likes": 0,
      "comments": 0,
      "ig_time": "2026-12-23T22:00:56+0000",
-     "reach": 0,
+     "reach": 4,
      "saved": 0,
      "shares": 0,
-     "views": 0,
+     "views": 12,
      "total_interactions": 0
     },
     {
@@ -955,6 +968,48 @@
      "verdict": "PASS",
      "review_summary": "Every claim in the headlines and caption matches the source. The allegations are attributed correctly, and the 4.5x figure and the CEO's \"bad feature\" quote are credited to the right people. The caption has the Source line, the sign-off, and 5 hashtags. The only note is a low-severity one about the ",
      "issues_fixed": 6,
+     "media_id": null,
+     "permalink": null,
+     "published_at": null
+    },
+    {
+     "date": "2026-12-24",
+     "post": "post_01",
+     "status": "approved",
+     "headline": "FRIEND PLASTERED NYC WITH 11,000 SUBWAY ADS, AND NOW ITS AI PENDANT COSTS $999 A MONTH",
+     "score": 8,
+     "source": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+     "verdict": "PASS",
+     "review_summary": "Every number, name, quote and hedge in the headlines and caption matches The Verge article, and the arithmetic holds: $999 \u00d7 12 = $11,988, and $999 \u2212 $249 = $750. The format is correct: a Source line, the sign-off, 5 hashtags, and a length well under 2,200 characters.",
+     "issues_fixed": 6,
+     "media_id": null,
+     "permalink": null,
+     "published_at": null
+    },
+    {
+     "date": "2026-12-24",
+     "post": "post_02",
+     "status": "approved",
+     "headline": "OPENAI'S AI PROPOSED MARRIAGE AND WROTE POETRY. NOW OPENAI BLAMES AN EMPLOYEE FOR ITS INTERNET ACCESS",
+     "score": 8,
+     "source": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+     "verdict": "PASS",
+     "review_summary": "The post matches the source, and the hedges ('OpenAI says', 'reportedly'-style attribution) survive. The only edit is a trivial one: scare quotes around \"daughter\" on slide 3, as in the source.",
+     "issues_fixed": 7,
+     "media_id": null,
+     "permalink": null,
+     "published_at": null
+    },
+    {
+     "date": "2026-12-24",
+     "post": "post_03",
+     "status": "approved",
+     "headline": "META LAUNCHED A NETWORK WHERE AI AGENTS TALK TO EACH OTHER SO YOU DON'T HAVE TO",
+     "score": 7,
+     "source": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+     "verdict": "PASS",
+     "review_summary": "The post matches the TechCrunch source on the Muse Network, shared spaces, approvals and the encryption claim. The only issues are low-severity wording ones, and none block publishing.",
+     "issues_fixed": 9,
      "media_id": null,
      "permalink": null,
      "published_at": null
