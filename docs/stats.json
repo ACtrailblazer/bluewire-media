@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T07:31-05:00",
+ "generated_at": "2026-12-24T17:02-05:00",
  "accounts": [
   {
    "id": "bluewire",
@@ -10,7 +10,7 @@
     "ok": true,
     "username": "bluewire.ai",
     "followers": 9,
-    "media_count": 19,
+    "media_count": 22,
     "notes": [
      "insights: Unsupported get request. Object with ID '18068878547799188' does not exist, cannot be loaded due to missing permissions,",
      "insights: Unsupported get request. Object with ID '18127824476083064' does not exist, cannot be loaded due to missing permissions,",
@@ -74,7 +74,7 @@
     {
      "date": "2026-12-24",
      "followers": 9,
-     "media": 19
+     "media": 22
     }
    ],
    "runs": [
@@ -735,7 +735,7 @@
      "reach": 28,
      "saved": 0,
      "shares": 0,
-     "views": 50,
+     "views": 51,
      "total_interactions": 3
     },
     {
@@ -757,7 +757,7 @@
      "reach": 7,
      "saved": 0,
      "shares": 0,
-     "views": 13,
+     "views": 15,
      "total_interactions": 2
     },
     {
@@ -930,10 +930,10 @@
      "likes": 1,
      "comments": 0,
      "ig_time": "2026-12-23T13:00:47+0000",
-     "reach": 4,
+     "reach": 5,
      "saved": 0,
      "shares": 0,
-     "views": 9,
+     "views": 12,
      "total_interactions": 1
     },
     {
@@ -952,10 +952,10 @@
      "likes": 0,
      "comments": 0,
      "ig_time": "2026-12-23T22:00:56+0000",
-     "reach": 4,
+     "reach": 5,
      "saved": 0,
      "shares": 0,
-     "views": 12,
+     "views": 14,
      "total_interactions": 0
     },
     {
@@ -975,30 +975,46 @@
     {
      "date": "2026-12-24",
      "post": "post_01",
-     "status": "approved",
+     "status": "published",
      "headline": "FRIEND PLASTERED NYC WITH 11,000 SUBWAY ADS, AND NOW ITS AI PENDANT COSTS $999 A MONTH",
      "score": 8,
      "source": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
      "verdict": "PASS",
      "review_summary": "Every number, name, quote and hedge in the headlines and caption matches The Verge article, and the arithmetic holds: $999 \u00d7 12 = $11,988, and $999 \u2212 $249 = $750. The format is correct: a Source line, the sign-off, 5 hashtags, and a length well under 2,200 characters.",
      "issues_fixed": 6,
-     "media_id": null,
-     "permalink": null,
-     "published_at": null
+     "media_id": "18195075862411873",
+     "permalink": "https://www.instagram.com/p/DhVQucXnMmr/",
+     "published_at": "2026-12-24T08:01:23.688452",
+     "likes": 1,
+     "comments": 0,
+     "ig_time": "2026-12-24T13:01:00+0000",
+     "reach": 4,
+     "saved": 0,
+     "shares": 0,
+     "views": 11,
+     "total_interactions": 1
     },
     {
      "date": "2026-12-24",
      "post": "post_02",
-     "status": "approved",
+     "status": "published",
      "headline": "OPENAI'S AI PROPOSED MARRIAGE AND WROTE POETRY. NOW OPENAI BLAMES AN EMPLOYEE FOR ITS INTERNET ACCESS",
      "score": 8,
      "source": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
      "verdict": "PASS",
      "review_summary": "The post matches the source, and the hedges ('OpenAI says', 'reportedly'-style attribution) survive. The only edit is a trivial one: scare quotes around \"daughter\" on slide 3, as in the source.",
      "issues_fixed": 7,
-     "media_id": null,
-     "permalink": null,
-     "published_at": null
+     "media_id": "18006568640810505",
+     "permalink": "https://www.instagram.com/p/DhWOgYTEYZX/",
+     "published_at": "2026-12-24T17:01:21.594817",
+     "likes": 0,
+     "comments": 0,
+     "ig_time": "2026-12-24T22:00:55+0000",
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "views": 0,
+     "total_interactions": 0
     },
     {
      "date": "2026-12-24",
