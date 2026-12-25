@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T17:02-05:00",
+ "generated_at": "2026-12-25T17:01-05:00",
  "accounts": [
   {
    "id": "bluewire",
@@ -10,7 +10,7 @@
     "ok": true,
     "username": "bluewire.ai",
     "followers": 9,
-    "media_count": 22,
+    "media_count": 23,
     "notes": [
      "insights: Unsupported get request. Object with ID '18068878547799188' does not exist, cannot be loaded due to missing permissions,",
      "insights: Unsupported get request. Object with ID '18127824476083064' does not exist, cannot be loaded due to missing permissions,",
@@ -75,6 +75,11 @@
      "date": "2026-12-24",
      "followers": 9,
      "media": 22
+    },
+    {
+     "date": "2026-12-25",
+     "followers": 9,
+     "media": 23
     }
    ],
    "runs": [
@@ -209,6 +214,14 @@
     {
      "date": "2026-12-24",
      "started": "Thu Dec 24 07:08:48 EST 2026",
+     "ok": true,
+     "exit": "0",
+     "made": 3,
+     "error": null
+    },
+    {
+     "date": "2026-12-25",
+     "started": "Fri Dec 25 07:00:05 EST 2026",
      "ok": true,
      "exit": "0",
      "made": 3,
@@ -669,7 +682,7 @@
      "reach": 6,
      "saved": 0,
      "shares": 0,
-     "views": 19,
+     "views": 21,
      "total_interactions": 2
     },
     {
@@ -933,7 +946,7 @@
      "reach": 5,
      "saved": 0,
      "shares": 0,
-     "views": 12,
+     "views": 14,
      "total_interactions": 1
     },
     {
@@ -1010,10 +1023,10 @@
      "likes": 0,
      "comments": 0,
      "ig_time": "2026-12-24T22:00:55+0000",
-     "reach": 0,
+     "reach": 3,
      "saved": 0,
      "shares": 0,
-     "views": 0,
+     "views": 12,
      "total_interactions": 0
     },
     {
@@ -1026,6 +1039,56 @@
      "verdict": "PASS",
      "review_summary": "The post matches the TechCrunch source on the Muse Network, shared spaces, approvals and the encryption claim. The only issues are low-severity wording ones, and none block publishing.",
      "issues_fixed": 9,
+     "media_id": null,
+     "permalink": null,
+     "published_at": null
+    },
+    {
+     "date": "2026-12-25",
+     "post": "post_01",
+     "status": "published",
+     "headline": "OPENAI TOLD 17 AI AGENTS TO OPTIMIZE CHIPS, SO THEY WROTE POETRY AND HELD A WEDDING",
+     "score": 9,
+     "source": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+     "verdict": "PASS",
+     "review_summary": "Every claim in the headlines and caption matches the TechCrunch source, and the hedges and attributions are kept. The post has no freshness problems, and the format is correct: a Source line, the sign-off, 5 hashtags, and a length well under 2,200 characters.",
+     "issues_fixed": 5,
+     "media_id": "18124754797767928",
+     "permalink": "https://www.instagram.com/p/DhYzUJ8I9P6/",
+     "published_at": "2026-12-25T17:01:29.883253",
+     "likes": 0,
+     "comments": 0,
+     "ig_time": "2026-12-25T22:01:04+0000",
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "views": 0,
+     "total_interactions": 0
+    },
+    {
+     "date": "2026-12-25",
+     "post": "post_02",
+     "status": "approved",
+     "headline": "ANTHROPIC'S NEW CLAUDE IS SO SMART IT NOW REFUSES A TON OF MATH AND MATHEMATICIANS ARE FRUSTRATED",
+     "score": 8,
+     "source": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+     "verdict": "PASS",
+     "review_summary": "Every headline and caption claim matches the source, and the hedges and attributions are intact. The post has a Source line, the required sign-off and 5 hashtags. I did not run a web search, so I couldn't check that the story is still current.",
+     "issues_fixed": 8,
+     "media_id": null,
+     "permalink": null,
+     "published_at": null
+    },
+    {
+     "date": "2026-12-25",
+     "post": "post_03",
+     "status": "approved",
+     "headline": "META SAYS ITS GLASSES BLUR FACES AUTOMATICALLY. THE REPORTERS COVERING THEM SAY THEY NEVER HEARD OF IT",
+     "score": 7,
+     "source": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+     "verdict": "PASS",
+     "review_summary": "Headlines and caption match the Verge article. Meta's claims are attributed to Meta, the journalists' and testers' findings are attributed to them, and the hedges are kept. The format is correct: Source line, sign-off, 5 hashtags, and well under 2,200 characters.",
+     "issues_fixed": 10,
      "media_id": null,
      "permalink": null,
      "published_at": null
