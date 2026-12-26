@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T17:01-05:00",
+ "generated_at": "2026-12-26T07:12-05:00",
  "accounts": [
   {
    "id": "bluewire",
@@ -78,6 +78,11 @@
     },
     {
      "date": "2026-12-25",
+     "followers": 9,
+     "media": 23
+    },
+    {
+     "date": "2026-12-26",
      "followers": 9,
      "media": 23
     }
@@ -968,7 +973,7 @@
      "reach": 5,
      "saved": 0,
      "shares": 0,
-     "views": 14,
+     "views": 15,
      "total_interactions": 0
     },
     {
@@ -1056,14 +1061,14 @@
      "media_id": "18124754797767928",
      "permalink": "https://www.instagram.com/p/DhYzUJ8I9P6/",
      "published_at": "2026-12-25T17:01:29.883253",
-     "likes": 0,
+     "likes": 1,
      "comments": 0,
      "ig_time": "2026-12-25T22:01:04+0000",
-     "reach": 0,
+     "reach": 3,
      "saved": 0,
      "shares": 0,
-     "views": 0,
-     "total_interactions": 0
+     "views": 11,
+     "total_interactions": 1
     },
     {
      "date": "2026-12-25",
