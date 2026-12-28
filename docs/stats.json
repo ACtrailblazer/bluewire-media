@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T07:46-05:00",
+ "generated_at": "2026-12-28T17:02-05:00",
  "accounts": [
   {
    "id": "bluewire",
@@ -10,12 +10,11 @@
     "ok": true,
     "username": "bluewire.ai",
     "followers": 9,
-    "media_count": 26,
+    "media_count": 28,
     "notes": [
      "insights: Unsupported get request. Object with ID '18068878547799188' does not exist, cannot be loaded due to missing permissions,",
      "insights: Unsupported get request. Object with ID '18127824476083064' does not exist, cannot be loaded due to missing permissions,",
      "insights: Unsupported get request. Object with ID '18146507680619142' does not exist, cannot be loaded due to missing permissions,",
-     "post fields: HTTPSConnectionPool(host='graph.facebook.com', port=443): Read timed out. (read timeout=30)",
      "post fields: Unsupported get request. Object with ID '18068878547799188' does not exist, cannot be loaded due to missing permissions,",
      "post fields: Unsupported get request. Object with ID '18127824476083064' does not exist, cannot be loaded due to missing permissions,",
      "post fields: Unsupported get request. Object with ID '18146507680619142' does not exist, cannot be loaded due to missing permissions,"
@@ -95,7 +94,7 @@
     {
      "date": "2026-12-28",
      "followers": 9,
-     "media": 26
+     "media": 28
     }
    ],
    "runs": [
@@ -1144,7 +1143,7 @@
      "reach": 4,
      "saved": 0,
      "shares": 0,
-     "views": 12,
+     "views": 14,
      "total_interactions": 1
     },
     {
@@ -1160,6 +1159,9 @@
      "media_id": "18029569325938293",
      "permalink": "https://www.instagram.com/p/Dhda3Fdjl7w/",
      "published_at": "2026-12-27T12:03:57.618948",
+     "likes": 1,
+     "comments": 0,
+     "ig_time": "2026-12-27T17:03:33+0000",
      "reach": 3,
      "saved": 0,
      "shares": 0,
@@ -1182,39 +1184,55 @@
      "likes": 1,
      "comments": 0,
      "ig_time": "2026-12-27T22:02:34+0000",
-     "reach": 4,
+     "reach": 5,
      "saved": 0,
      "shares": 0,
-     "views": 11,
+     "views": 15,
      "total_interactions": 1
     },
     {
      "date": "2026-12-28",
      "post": "post_01",
-     "status": "approved",
+     "status": "published",
      "headline": "TRUMP SAID HE'D SIGN THE CHIP BILL. A MESSAGE NOW REPORTEDLY WARNS OF WORLD WAR III",
      "score": 8,
      "source": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
      "verdict": "PASS",
      "review_summary": "The headlines and caption match the TechCrunch/Axios source. The 'reportedly' hedges are kept, the quotes are accurate, and the unanimous votes and year-end veto deadline are stated correctly. The images are neutral, with no text, people or misleading locations, and the format is correct.",
      "issues_fixed": 3,
-     "media_id": null,
-     "permalink": null,
-     "published_at": null
+     "media_id": "18352153846261357",
+     "permalink": "https://www.instagram.com/p/DhfkXYvJHkC/",
+     "published_at": "2026-12-28T08:06:50.735384",
+     "likes": 0,
+     "comments": 0,
+     "ig_time": "2026-12-28T13:05:05+0000",
+     "reach": 5,
+     "saved": 0,
+     "shares": 0,
+     "views": 16,
+     "total_interactions": 0
     },
     {
      "date": "2026-12-28",
      "post": "post_02",
-     "status": "approved",
+     "status": "published",
      "headline": "GOOGLE IS ADDING GUARDRAILS TO STOP GEMINI FROM BREAKING ENCRYPTION AFTER AI FEARS SPARKED A BITCOIN SELLOFF",
      "score": 8,
      "source": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
      "verdict": "PASS",
      "review_summary": "Every claim in the headlines and caption matches the TechCrunch source, and the hedges survive ('says', 'reportedly', 'appeared to'). The format is correct: Source line, sign-off, 5 hashtags, well under 2,200 characters. Only low-severity style notes remain.",
      "issues_fixed": 10,
-     "media_id": null,
-     "permalink": null,
-     "published_at": null
+     "media_id": "17954062176068281",
+     "permalink": "https://www.instagram.com/p/Dhgh1zwpPzI/",
+     "published_at": "2026-12-28T17:02:38.790216",
+     "likes": 0,
+     "comments": 0,
+     "ig_time": "2026-12-28T22:02:13+0000",
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "views": 0,
+     "total_interactions": 0
     },
     {
      "date": "2026-12-28",
@@ -1245,13 +1263,13 @@
      "likes": 4,
      "comments": 0,
      "ig_time": "2026-12-17T20:48:54+0000",
-     "reach": 162,
+     "reach": 163,
      "saved": 0,
      "shares": 6,
-     "views": 190,
+     "views": 191,
      "total_interactions": 12,
-     "ig_reels_avg_watch_time": 9135,
-     "ig_reels_video_view_total_time": 1589580
+     "ig_reels_avg_watch_time": 9111,
+     "ig_reels_video_view_total_time": 1594477
     },
     {
      "date": "2026-12-21",
