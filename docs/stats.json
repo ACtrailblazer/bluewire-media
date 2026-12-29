@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T17:02-05:00",
+ "generated_at": "2026-12-29T07:36-05:00",
  "accounts": [
   {
    "id": "bluewire",
@@ -7,18 +7,8 @@
    "handle": "@bluewire.ai",
    "niche": "ai_news",
    "account": {
-    "ok": true,
-    "username": "bluewire.ai",
-    "followers": 9,
-    "media_count": 28,
-    "notes": [
-     "insights: Unsupported get request. Object with ID '18068878547799188' does not exist, cannot be loaded due to missing permissions,",
-     "insights: Unsupported get request. Object with ID '18127824476083064' does not exist, cannot be loaded due to missing permissions,",
-     "insights: Unsupported get request. Object with ID '18146507680619142' does not exist, cannot be loaded due to missing permissions,",
-     "post fields: Unsupported get request. Object with ID '18068878547799188' does not exist, cannot be loaded due to missing permissions,",
-     "post fields: Unsupported get request. Object with ID '18127824476083064' does not exist, cannot be loaded due to missing permissions,",
-     "post fields: Unsupported get request. Object with ID '18146507680619142' does not exist, cannot be loaded due to missing permissions,"
-    ]
+    "ok": false,
+    "error": "HTTPSConnectionPool(host='graph.facebook.com', port=443): Read timed out. (read timeout=30)"
    },
    "history": [
     {
@@ -257,6 +247,14 @@
      "exit": "0",
      "made": 3,
      "error": null
+    },
+    {
+     "date": "2026-12-29",
+     "started": "Tue Dec 29 07:00:04 EST 2026",
+     "ok": true,
+     "exit": "0",
+     "made": 3,
+     "error": null
     }
    ],
    "posts": [
@@ -356,15 +354,7 @@
      "issues_fixed": 0,
      "media_id": "17916819726582835",
      "permalink": "https://www.instagram.com/p/Dg0f_JjjMjY/",
-     "published_at": "2026-12-11T14:39:35.898025",
-     "likes": 6,
-     "comments": 0,
-     "ig_time": "2026-12-11T19:39:23+0000",
-     "reach": 16,
-     "saved": 0,
-     "shares": 0,
-     "views": 27,
-     "total_interactions": 6
+     "published_at": "2026-12-11T14:39:35.898025"
     },
     {
      "date": "2026-12-10",
@@ -532,15 +522,7 @@
      "issues_fixed": 11,
      "media_id": "18105641333690339",
      "permalink": "https://www.instagram.com/p/Dg8Mu4oGLee/",
-     "published_at": "2026-12-14T14:25:21.415945",
-     "likes": 1,
-     "comments": 0,
-     "ig_time": "2026-12-14T19:25:09+0000",
-     "reach": 11,
-     "saved": 0,
-     "shares": 1,
-     "views": 26,
-     "total_interactions": 2
+     "published_at": "2026-12-14T14:25:21.415945"
     },
     {
      "date": "2026-12-14",
@@ -554,15 +536,7 @@
      "issues_fixed": 5,
      "media_id": "17978865606189152",
      "permalink": "https://www.instagram.com/p/Dg8laf8Drdm/",
-     "published_at": "2026-12-14T18:00:54.859452",
-     "likes": 2,
-     "comments": 0,
-     "ig_time": "2026-12-14T23:00:44+0000",
-     "reach": 7,
-     "saved": 0,
-     "shares": 0,
-     "views": 14,
-     "total_interactions": 2
+     "published_at": "2026-12-14T18:00:54.859452"
     },
     {
      "date": "2026-12-15",
@@ -618,15 +592,7 @@
      "issues_fixed": 6,
      "media_id": "18133285378868318",
      "permalink": "https://www.instagram.com/p/DhAqV25lhZc/",
-     "published_at": "2026-12-16T08:01:03.315823",
-     "likes": 1,
-     "comments": 0,
-     "ig_time": "2026-12-16T13:00:45+0000",
-     "reach": 6,
-     "saved": 0,
-     "shares": 0,
-     "views": 13,
-     "total_interactions": 1
+     "published_at": "2026-12-16T08:01:03.315823"
     },
     {
      "date": "2026-12-16",
@@ -640,15 +606,7 @@
      "issues_fixed": 13,
      "media_id": "18123917660088258",
      "permalink": "https://www.instagram.com/p/DhBFzmjj0BL/",
-     "published_at": "2026-12-16T12:00:58.525691",
-     "likes": 1,
-     "comments": 0,
-     "ig_time": "2026-12-16T17:00:45+0000",
-     "reach": 6,
-     "saved": 0,
-     "shares": 0,
-     "views": 14,
-     "total_interactions": 1
+     "published_at": "2026-12-16T12:00:58.525691"
     },
     {
      "date": "2026-12-17",
@@ -662,15 +620,7 @@
      "issues_fixed": 9,
      "media_id": "18136601161696905",
      "permalink": "https://www.instagram.com/p/DhDPJFZJbMk/",
-     "published_at": "2026-12-17T08:01:01.858810",
-     "likes": 1,
-     "comments": 0,
-     "ig_time": "2026-12-17T13:00:49+0000",
-     "reach": 7,
-     "saved": 0,
-     "shares": 0,
-     "views": 22,
-     "total_interactions": 1
+     "published_at": "2026-12-17T08:01:01.858810"
     },
     {
      "date": "2026-12-17",
@@ -684,15 +634,7 @@
      "issues_fixed": 6,
      "media_id": "17962038036335571",
      "permalink": "https://www.instagram.com/p/DhDqmY2gEVC/",
-     "published_at": "2026-12-17T12:01:01.012163",
-     "likes": 1,
-     "comments": 0,
-     "ig_time": "2026-12-17T17:00:45+0000",
-     "reach": 4,
-     "saved": 0,
-     "shares": 0,
-     "views": 18,
-     "total_interactions": 1
+     "published_at": "2026-12-17T12:01:01.012163"
     },
     {
      "date": "2026-12-17",
@@ -706,15 +648,7 @@
      "issues_fixed": 7,
      "media_id": "17927682087224630",
      "permalink": "https://www.instagram.com/p/DhEM7h9pdgu/",
-     "published_at": "2026-12-17T17:00:56.707719",
-     "likes": 2,
-     "comments": 0,
-     "ig_time": "2026-12-17T22:00:44+0000",
-     "reach": 6,
-     "saved": 0,
-     "shares": 0,
-     "views": 21,
-     "total_interactions": 2
+     "published_at": "2026-12-17T17:00:56.707719"
     },
     {
      "date": "2026-12-18",
@@ -728,15 +662,7 @@
      "issues_fixed": 6,
      "media_id": "17926597260530148",
      "permalink": "https://www.instagram.com/p/DhFz7nzFIqS/",
-     "published_at": "2026-12-18T08:00:56.817399",
-     "likes": 1,
-     "comments": 0,
-     "ig_time": "2026-12-18T13:00:45+0000",
-     "reach": 6,
-     "saved": 0,
-     "shares": 0,
-     "views": 12,
-     "total_interactions": 1
+     "published_at": "2026-12-18T08:00:56.817399"
     },
     {
      "date": "2026-12-18",
@@ -750,15 +676,7 @@
      "issues_fixed": 8,
      "media_id": "18646290283026580",
      "permalink": "https://www.instagram.com/p/DhGPZe6Dozh/",
-     "published_at": "2026-12-18T12:01:00.793166",
-     "likes": 2,
-     "comments": 0,
-     "ig_time": "2026-12-18T17:00:46+0000",
-     "reach": 8,
-     "saved": 0,
-     "shares": 0,
-     "views": 18,
-     "total_interactions": 2
+     "published_at": "2026-12-18T12:01:00.793166"
     },
     {
      "date": "2026-12-18",
@@ -772,15 +690,7 @@
      "issues_fixed": 9,
      "media_id": "18107151413392290",
      "permalink": "https://www.instagram.com/p/DhGxulPFJg_/",
-     "published_at": "2026-12-18T17:01:02.074687",
-     "likes": 2,
-     "comments": 0,
-     "ig_time": "2026-12-18T22:00:50+0000",
-     "reach": 28,
-     "saved": 0,
-     "shares": 0,
-     "views": 51,
-     "total_interactions": 3
+     "published_at": "2026-12-18T17:01:02.074687"
     },
     {
      "date": "2026-12-19",
@@ -794,15 +704,7 @@
      "issues_fixed": 4,
      "media_id": "18038078798887079",
      "permalink": "https://www.instagram.com/p/DhIYuJIpLGX/",
-     "published_at": "2026-12-19T08:00:55.798746",
-     "likes": 1,
-     "comments": 0,
-     "ig_time": "2026-12-19T13:00:44+0000",
-     "reach": 7,
-     "saved": 0,
-     "shares": 0,
-     "views": 15,
-     "total_interactions": 2
+     "published_at": "2026-12-19T08:00:55.798746"
     },
     {
      "date": "2026-12-19",
@@ -970,15 +872,7 @@
      "issues_fixed": 9,
      "media_id": "18187680028427649",
      "permalink": "https://www.instagram.com/p/DhSr6K7ERyo/",
-     "published_at": "2026-12-23T08:00:47",
-     "likes": 1,
-     "comments": 0,
-     "ig_time": "2026-12-23T13:00:47+0000",
-     "reach": 5,
-     "saved": 0,
-     "shares": 0,
-     "views": 14,
-     "total_interactions": 1
+     "published_at": "2026-12-23T08:00:47"
     },
     {
      "date": "2026-12-23",
@@ -992,15 +886,7 @@
      "issues_fixed": 2,
      "media_id": "18219573367364347",
      "permalink": "https://www.instagram.com/p/DhTptvTHCOU/",
-     "published_at": "2026-12-23T17:01:19.975909",
-     "likes": 0,
-     "comments": 0,
-     "ig_time": "2026-12-23T22:00:56+0000",
-     "reach": 5,
-     "saved": 0,
-     "shares": 0,
-     "views": 15,
-     "total_interactions": 0
+     "published_at": "2026-12-23T17:01:19.975909"
     },
     {
      "date": "2026-12-23",
@@ -1028,15 +914,7 @@
      "issues_fixed": 6,
      "media_id": "18195075862411873",
      "permalink": "https://www.instagram.com/p/DhVQucXnMmr/",
-     "published_at": "2026-12-24T08:01:23.688452",
-     "likes": 1,
-     "comments": 0,
-     "ig_time": "2026-12-24T13:01:00+0000",
-     "reach": 4,
-     "saved": 0,
-     "shares": 0,
-     "views": 11,
-     "total_interactions": 1
+     "published_at": "2026-12-24T08:01:23.688452"
     },
     {
      "date": "2026-12-24",
@@ -1050,15 +928,7 @@
      "issues_fixed": 7,
      "media_id": "18006568640810505",
      "permalink": "https://www.instagram.com/p/DhWOgYTEYZX/",
-     "published_at": "2026-12-24T17:01:21.594817",
-     "likes": 0,
-     "comments": 0,
-     "ig_time": "2026-12-24T22:00:55+0000",
-     "reach": 3,
-     "saved": 0,
-     "shares": 0,
-     "views": 12,
-     "total_interactions": 0
+     "published_at": "2026-12-24T17:01:21.594817"
     },
     {
      "date": "2026-12-24",
@@ -1086,15 +956,7 @@
      "issues_fixed": 5,
      "media_id": "18124754797767928",
      "permalink": "https://www.instagram.com/p/DhYzUJ8I9P6/",
-     "published_at": "2026-12-25T17:01:29.883253",
-     "likes": 1,
-     "comments": 0,
-     "ig_time": "2026-12-25T22:01:04+0000",
-     "reach": 4,
-     "saved": 0,
-     "shares": 0,
-     "views": 12,
-     "total_interactions": 1
+     "published_at": "2026-12-25T17:01:29.883253"
     },
     {
      "date": "2026-12-25",
@@ -1136,15 +998,7 @@
      "issues_fixed": 12,
      "media_id": "18460085263193950",
      "permalink": "https://www.instagram.com/p/Dhc_Ze8EbrZ/",
-     "published_at": "2026-12-27T08:03:59.304086",
-     "likes": 1,
-     "comments": 0,
-     "ig_time": "2026-12-27T13:03:35+0000",
-     "reach": 4,
-     "saved": 0,
-     "shares": 0,
-     "views": 14,
-     "total_interactions": 1
+     "published_at": "2026-12-27T08:03:59.304086"
     },
     {
      "date": "2026-12-27",
@@ -1158,15 +1012,7 @@
      "issues_fixed": 7,
      "media_id": "18029569325938293",
      "permalink": "https://www.instagram.com/p/Dhda3Fdjl7w/",
-     "published_at": "2026-12-27T12:03:57.618948",
-     "likes": 1,
-     "comments": 0,
-     "ig_time": "2026-12-27T17:03:33+0000",
-     "reach": 3,
-     "saved": 0,
-     "shares": 0,
-     "views": 7,
-     "total_interactions": 1
+     "published_at": "2026-12-27T12:03:57.618948"
     },
     {
      "date": "2026-12-27",
@@ -1180,15 +1026,7 @@
      "issues_fixed": 6,
      "media_id": "18130102735916356",
      "permalink": "https://www.instagram.com/p/Dhd9FDLkXJ2/",
-     "published_at": "2026-12-27T17:02:59.967378",
-     "likes": 1,
-     "comments": 0,
-     "ig_time": "2026-12-27T22:02:34+0000",
-     "reach": 5,
-     "saved": 0,
-     "shares": 0,
-     "views": 15,
-     "total_interactions": 1
+     "published_at": "2026-12-27T17:02:59.967378"
     },
     {
      "date": "2026-12-28",
@@ -1202,15 +1040,7 @@
      "issues_fixed": 3,
      "media_id": "18352153846261357",
      "permalink": "https://www.instagram.com/p/DhfkXYvJHkC/",
-     "published_at": "2026-12-28T08:06:50.735384",
-     "likes": 0,
-     "comments": 0,
-     "ig_time": "2026-12-28T13:05:05+0000",
-     "reach": 5,
-     "saved": 0,
-     "shares": 0,
-     "views": 16,
-     "total_interactions": 0
+     "published_at": "2026-12-28T08:06:50.735384"
     },
     {
      "date": "2026-12-28",
@@ -1224,15 +1054,7 @@
      "issues_fixed": 10,
      "media_id": "17954062176068281",
      "permalink": "https://www.instagram.com/p/Dhgh1zwpPzI/",
-     "published_at": "2026-12-28T17:02:38.790216",
-     "likes": 0,
-     "comments": 0,
-     "ig_time": "2026-12-28T22:02:13+0000",
-     "reach": 0,
-     "saved": 0,
-     "shares": 0,
-     "views": 0,
-     "total_interactions": 0
+     "published_at": "2026-12-28T17:02:38.790216"
     },
     {
      "date": "2026-12-28",
@@ -1249,6 +1071,48 @@
      "published_at": null
     },
     {
+     "date": "2026-12-29",
+     "post": "post_01",
+     "status": "approved",
+     "headline": "ANTHROPIC SECRETLY RAN A HIDDEN MODULE IN CLAUDE DESKTOP THAT SCANNED SOME USERS' PCS. NOW IT'S REMOVED AFTER SPYWARE BACKLASH",
+     "score": 8,
+     "source": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+     "verdict": "PASS",
+     "review_summary": "Every number, name, date and attribution matches The Verge article, and the hedges ('Anthropic says') are kept. The format is correct: the Source line, the sign-off and 5 hashtags are all there.",
+     "issues_fixed": 6,
+     "media_id": null,
+     "permalink": null,
+     "published_at": null
+    },
+    {
+     "date": "2026-12-29",
+     "post": "post_02",
+     "status": "approved",
+     "headline": "GMAIL'S NEW AI INBOX HIDES THE JUNK AND TURNS YOUR EMAIL INTO A TO-DO LIST",
+     "score": 7,
+     "source": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+     "verdict": "PASS",
+     "review_summary": "The facts, hedges and caption format all match The Verge piece. The caption makes clear these are one writer's impressions, and the slide 4 'may' keeps the robots-talking-to-robots idea as speculation. The images are neutral, with no identifiable people, no visible logos, and nothing cut off.",
+     "issues_fixed": 2,
+     "media_id": null,
+     "permalink": null,
+     "published_at": null
+    },
+    {
+     "date": "2026-12-29",
+     "post": "post_03",
+     "status": "approved",
+     "headline": "AI IS SQUEEZING JUNIOR CODERS. BUT THE SECURITY FLAWS PILING UP COULD MEAN NEW JOBS",
+     "score": 7,
+     "source": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+     "verdict": "PASS",
+     "review_summary": "Every number, name and attribution matches the TechCrunch source, including the Epoch AI, NVD and BLS figures. The caption format is correct. Only low-severity style notes remain.",
+     "issues_fixed": 13,
+     "media_id": null,
+     "permalink": null,
+     "published_at": null
+    },
+    {
      "date": "2026-12-17",
      "post": "reel lyria4",
      "kind": "reel",
@@ -1259,17 +1123,7 @@
      "duration": null,
      "media_id": "18123833987004491",
      "permalink": "https://www.instagram.com/reel/DhEEp_tAt9X/",
-     "published_at": "2026-12-17T15:49:00.699707",
-     "likes": 4,
-     "comments": 0,
-     "ig_time": "2026-12-17T20:48:54+0000",
-     "reach": 163,
-     "saved": 0,
-     "shares": 6,
-     "views": 191,
-     "total_interactions": 12,
-     "ig_reels_avg_watch_time": 9111,
-     "ig_reels_video_view_total_time": 1594477
+     "published_at": "2026-12-17T15:49:00.699707"
     },
     {
      "date": "2026-12-21",
@@ -1282,19 +1136,7 @@
      "duration": 35.69,
      "media_id": "18075146831786417",
      "permalink": "https://www.instagram.com/reel/DhQoVBNueHh/",
-     "published_at": "2026-12-22T12:51:35.770331",
-     "likes": 6,
-     "comments": 0,
-     "ig_time": "2026-12-22T17:51:27+0000",
-     "reach": 65,
-     "saved": 2,
-     "shares": 5,
-     "views": 79,
-     "total_interactions": 14,
-     "ig_reels_avg_watch_time": 6351,
-     "ig_reels_video_view_total_time": 457325,
-     "avg_watch_s": 6.4,
-     "watch_through": 0.18
+     "published_at": "2026-12-22T12:51:35.770331"
     },
     {
      "date": "2026-12-23",
@@ -1307,19 +1149,7 @@
      "duration": 37.29,
      "media_id": "18133796305922300",
      "permalink": "https://www.instagram.com/reel/DhTUmOSghiR/",
-     "published_at": "2026-12-23T13:56:48.297021",
-     "likes": 1,
-     "comments": 0,
-     "ig_time": "2026-12-23T18:56:40+0000",
-     "reach": 19,
-     "saved": 0,
-     "shares": 0,
-     "views": 25,
-     "total_interactions": 2,
-     "ig_reels_avg_watch_time": 6799,
-     "ig_reels_video_view_total_time": 142782,
-     "avg_watch_s": 6.8,
-     "watch_through": 0.18
+     "published_at": "2026-12-23T13:56:48.297021"
     },
     {
      "date": "2026-12-24",
@@ -1332,19 +1162,7 @@
      "duration": 40.65,
      "media_id": "18118814579605163",
      "permalink": "https://www.instagram.com/reel/DhWOnv2MbRg/",
-     "published_at": "2026-12-24T17:02:20.213284",
-     "likes": 1,
-     "comments": 0,
-     "ig_time": "2026-12-24T22:02:11+0000",
-     "reach": 25,
-     "saved": 0,
-     "shares": 0,
-     "views": 25,
-     "total_interactions": 1,
-     "ig_reels_avg_watch_time": 4501,
-     "ig_reels_video_view_total_time": 108034,
-     "avg_watch_s": 4.5,
-     "watch_through": 0.11
+     "published_at": "2026-12-24T17:02:20.213284"
     }
    ]
   }
