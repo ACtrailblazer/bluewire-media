@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T17:29-05:00",
+ "generated_at": "2026-12-30T09:40-05:00",
  "accounts": [
   {
    "id": "bluewire",
@@ -12,11 +12,11 @@
     "followers": 9,
     "media_count": 30,
     "notes": [
-     "insights: HTTPSConnectionPool(host='graph.facebook.com', port=443): Read timed out. (read timeout=30)",
+     "insights: ('Connection aborted.', ConnectionResetError(54, 'Connection reset by peer'))",
      "insights: Unsupported get request. Object with ID '18068878547799188' does not exist, cannot be loaded due to missing permissions,",
      "insights: Unsupported get request. Object with ID '18127824476083064' does not exist, cannot be loaded due to missing permissions,",
      "insights: Unsupported get request. Object with ID '18146507680619142' does not exist, cannot be loaded due to missing permissions,",
-     "post fields: HTTPSConnectionPool(host='graph.facebook.com', port=443): Read timed out. (read timeout=30)",
+     "post fields: ('Connection aborted.', ConnectionResetError(54, 'Connection reset by peer'))",
      "post fields: Unsupported get request. Object with ID '18068878547799188' does not exist, cannot be loaded due to missing permissions,",
      "post fields: Unsupported get request. Object with ID '18127824476083064' does not exist, cannot be loaded due to missing permissions,",
      "post fields: Unsupported get request. Object with ID '18146507680619142' does not exist, cannot be loaded due to missing permissions,"
@@ -100,6 +100,11 @@
     },
     {
      "date": "2026-12-29",
+     "followers": 9,
+     "media": 30
+    },
+    {
+     "date": "2026-12-30",
      "followers": 9,
      "media": 30
     }
@@ -268,6 +273,14 @@
     {
      "date": "2026-12-29",
      "started": "Tue Dec 29 07:00:04 EST 2026",
+     "ok": true,
+     "exit": "0",
+     "made": 3,
+     "error": null
+    },
+    {
+     "date": "2026-12-30",
+     "started": "Wed Dec 30 07:46:14 EST 2026",
      "ok": true,
      "exit": "0",
      "made": 3,
@@ -656,9 +669,6 @@
      "media_id": "18123917660088258",
      "permalink": "https://www.instagram.com/p/DhBFzmjj0BL/",
      "published_at": "2026-12-16T12:00:58.525691",
-     "likes": 1,
-     "comments": 0,
-     "ig_time": "2026-12-16T17:00:45+0000",
      "reach": 6,
      "saved": 0,
      "shares": 0,
@@ -986,6 +996,9 @@
      "media_id": "18187680028427649",
      "permalink": "https://www.instagram.com/p/DhSr6K7ERyo/",
      "published_at": "2026-12-23T08:00:47",
+     "likes": 1,
+     "comments": 0,
+     "ig_time": "2026-12-23T13:00:47+0000",
      "reach": 5,
      "saved": 0,
      "shares": 0,
@@ -1173,7 +1186,12 @@
      "published_at": "2026-12-27T12:03:57.618948",
      "likes": 1,
      "comments": 0,
-     "ig_time": "2026-12-27T17:03:33+0000"
+     "ig_time": "2026-12-27T17:03:33+0000",
+     "reach": 3,
+     "saved": 0,
+     "shares": 0,
+     "views": 7,
+     "total_interactions": 1
     },
     {
      "date": "2026-12-27",
@@ -1235,10 +1253,10 @@
      "likes": 0,
      "comments": 0,
      "ig_time": "2026-12-28T22:02:13+0000",
-     "reach": 4,
+     "reach": 5,
      "saved": 0,
      "shares": 0,
-     "views": 13,
+     "views": 18,
      "total_interactions": 0
     },
     {
@@ -1270,12 +1288,7 @@
      "published_at": "2026-12-29T08:04:03.317057",
      "likes": 2,
      "comments": 0,
-     "ig_time": "2026-12-29T13:03:39+0000",
-     "reach": 4,
-     "saved": 0,
-     "shares": 0,
-     "views": 11,
-     "total_interactions": 2
+     "ig_time": "2026-12-29T13:03:39+0000"
     },
     {
      "date": "2026-12-29",
@@ -1314,6 +1327,48 @@
      "published_at": null
     },
     {
+     "date": "2026-12-30",
+     "post": "post_01",
+     "status": "approved",
+     "headline": "META'S AI CHIEF TOLD FOUNDERS HUMANS ARE STUPID AND AI WILL OUTBUILD THEM. NOW HE'S APOLOGIZING",
+     "score": 8,
+     "source": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+     "verdict": "PASS",
+     "review_summary": "The facts, names, numbers and hedges match the Verge source, and the quotes are attributed correctly. The apology and the 'taken out of context' defense are both covered fairly. The images are neutral and legible. I found only low-severity style points.",
+     "issues_fixed": 4,
+     "media_id": null,
+     "permalink": null,
+     "published_at": null
+    },
+    {
+     "date": "2026-12-30",
+     "post": "post_02",
+     "status": "approved",
+     "headline": "PLAYSTATION MAY HAVE USED YOUR DATA TO TRAIN AI SINCE SEPTEMBER. SONY ONLY TOLD YOU IN DECEMBER",
+     "score": 8,
+     "source": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+     "verdict": "PASS",
+     "review_summary": "All claims match The Verge article: the September 29th effective date, the December 26th notice, the data types, and the missing opt-out. Hedges like 'may have' and 'The Verge says' are kept. The format is correct, with a Source line, the sign-off, and 5 hashtags.",
+     "issues_fixed": 10,
+     "media_id": null,
+     "permalink": null,
+     "published_at": null
+    },
+    {
+     "date": "2026-12-30",
+     "post": "post_03",
+     "status": "approved",
+     "headline": "A CAR COMPANY SAYS ITS HUMANOID ROBOTS COULD EARN MORE PROFIT THAN ITS CARS WITHIN 3-4 YEARS",
+     "score": 8,
+     "source": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+     "verdict": "PASS",
+     "review_summary": "Every headline and caption claim matches the TechCrunch source. Hedges such as 'could', 'plans to', 'aims to' and 'says' are kept, and nothing reads as out of date. The caption format is correct: Source line, sign-off, and 5 hashtags.",
+     "issues_fixed": 5,
+     "media_id": null,
+     "permalink": null,
+     "published_at": null
+    },
+    {
      "date": "2026-12-17",
      "post": "reel lyria4",
      "kind": "reel",
@@ -1328,13 +1383,13 @@
      "likes": 4,
      "comments": 0,
      "ig_time": "2026-12-17T20:48:54+0000",
-     "reach": 163,
+     "reach": 165,
      "saved": 0,
      "shares": 6,
-     "views": 191,
+     "views": 193,
      "total_interactions": 12,
-     "ig_reels_avg_watch_time": 9111,
-     "ig_reels_video_view_total_time": 1594477
+     "ig_reels_avg_watch_time": 9071,
+     "ig_reels_video_view_total_time": 1605680
     },
     {
      "date": "2026-12-21",
