@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T08:38-05:00",
+ "generated_at": "2026-12-31T17:24-05:00",
  "accounts": [
   {
    "id": "bluewire",
@@ -10,8 +10,9 @@
     "ok": true,
     "username": "bluewire.ai",
     "followers": 9,
-    "media_count": 31,
+    "media_count": 33,
     "notes": [
+     "insights: HTTPSConnectionPool(host='graph.facebook.com', port=443): Read timed out. (read timeout=30)",
      "insights: Unsupported get request. Object with ID '18068878547799188' does not exist, cannot be loaded due to missing permissions,",
      "insights: Unsupported get request. Object with ID '18127824476083064' does not exist, cannot be loaded due to missing permissions,",
      "insights: Unsupported get request. Object with ID '18146507680619142' does not exist, cannot be loaded due to missing permissions,",
@@ -109,7 +110,7 @@
     {
      "date": "2026-12-31",
      "followers": 9,
-     "media": 31
+     "media": 33
     }
    ],
    "runs": [
@@ -1400,42 +1401,58 @@
      "media_id": "18144481069654565",
      "permalink": "https://www.instagram.com/p/DhnSRG7kpx-/",
      "published_at": "2026-12-31T08:10:37.891142",
-     "likes": 0,
+     "likes": 1,
      "comments": 0,
      "ig_time": "2026-12-31T13:00:47+0000",
-     "reach": 0,
+     "reach": 4,
      "saved": 0,
      "shares": 0,
-     "views": 0,
-     "total_interactions": 0
+     "views": 12,
+     "total_interactions": 1
     },
     {
      "date": "2026-12-31",
      "post": "post_02",
-     "status": "approved",
+     "status": "published",
      "headline": "GOOGLE DOCS KEEPS PUSHING GEMINI AT YOU. A BROADER AI OFF SWITCH IS HIDDEN INSIDE GMAIL",
      "score": 7,
      "source": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
      "verdict": "PASS",
      "review_summary": "The headlines and caption match the TechCrunch source. Names, the product list, the free and pro tiers, the CSS detail and the Gmail 'smart features' location are all accurate. The format is correct, with a Source line, the sign-off and 5 hashtags. Nothing is time-sensitive.",
      "issues_fixed": 11,
-     "media_id": null,
-     "permalink": null,
-     "published_at": null
+     "media_id": "18126337747975797",
+     "permalink": "https://www.instagram.com/p/DhnvZwzjhOI/",
+     "published_at": "2026-12-31T12:15:46.659605",
+     "likes": 0,
+     "comments": 0,
+     "ig_time": "2026-12-31T17:15:22+0000",
+     "reach": 3,
+     "saved": 0,
+     "shares": 0,
+     "views": 5,
+     "total_interactions": 0
     },
     {
      "date": "2026-12-31",
      "post": "post_03",
-     "status": "approved",
+     "status": "published",
      "headline": "CLAUDE NOW HAS AN OFFICE SUITE. ONE WRITER SAYS IT'S A FAST LANE TO WORKPLACE SLOP",
      "score": 7,
      "source": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
      "verdict": "PASS",
      "review_summary": "The headlines and caption match the source. They attribute the criticism to one writer and treat it as opinion. The caption also notes that the writer is fine with AI handling formatting and that docs can still be typed by hand. The format requirements are met.",
      "issues_fixed": 3,
-     "media_id": null,
-     "permalink": null,
-     "published_at": null
+     "media_id": "17931306249201393",
+     "permalink": "https://www.instagram.com/p/DhoQLbnlJY_/",
+     "published_at": "2026-12-31T17:24:08.075876",
+     "likes": 0,
+     "comments": 0,
+     "ig_time": "2026-12-31T22:01:52+0000",
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "views": 0,
+     "total_interactions": 0
     },
     {
      "date": "2026-12-17",
@@ -1499,16 +1516,7 @@
      "published_at": "2026-12-23T13:56:48.297021",
      "likes": 1,
      "comments": 0,
-     "ig_time": "2026-12-23T18:56:40+0000",
-     "reach": 19,
-     "saved": 0,
-     "shares": 0,
-     "views": 25,
-     "total_interactions": 2,
-     "ig_reels_avg_watch_time": 6799,
-     "ig_reels_video_view_total_time": 142782,
-     "avg_watch_s": 6.8,
-     "watch_through": 0.18
+     "ig_time": "2026-12-23T18:56:40+0000"
     },
     {
      "date": "2026-12-24",
