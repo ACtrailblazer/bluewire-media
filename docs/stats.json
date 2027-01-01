@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T17:24-05:00",
+ "generated_at": "2027-01-01T10:08-05:00",
  "accounts": [
   {
    "id": "bluewire",
@@ -10,7 +10,7 @@
     "ok": true,
     "username": "bluewire.ai",
     "followers": 9,
-    "media_count": 33,
+    "media_count": 34,
     "notes": [
      "insights: HTTPSConnectionPool(host='graph.facebook.com', port=443): Read timed out. (read timeout=30)",
      "insights: Unsupported get request. Object with ID '18068878547799188' does not exist, cannot be loaded due to missing permissions,",
@@ -111,6 +111,11 @@
      "date": "2026-12-31",
      "followers": 9,
      "media": 33
+    },
+    {
+     "date": "2027-01-01",
+     "followers": 9,
+     "media": 34
     }
    ],
    "runs": [
@@ -293,6 +298,14 @@
     {
      "date": "2026-12-31",
      "started": "Thu Dec 31 07:13:50 EST 2026",
+     "ok": true,
+     "exit": "0",
+     "made": 3,
+     "error": null
+    },
+    {
+     "date": "2027-01-01",
+     "started": "Fri Jan  1 07:00:06 EST 2027",
      "ok": true,
      "exit": "0",
      "made": 3,
@@ -1245,12 +1258,7 @@
      "published_at": "2026-12-28T08:06:50.735384",
      "likes": 0,
      "comments": 0,
-     "ig_time": "2026-12-28T13:05:05+0000",
-     "reach": 6,
-     "saved": 0,
-     "shares": 0,
-     "views": 17,
-     "total_interactions": 0
+     "ig_time": "2026-12-28T13:05:05+0000"
     },
     {
      "date": "2026-12-28",
@@ -1448,11 +1456,61 @@
      "likes": 0,
      "comments": 0,
      "ig_time": "2026-12-31T22:01:52+0000",
+     "reach": 4,
+     "saved": 0,
+     "shares": 0,
+     "views": 10,
+     "total_interactions": 0
+    },
+    {
+     "date": "2027-01-01",
+     "post": "post_01",
+     "status": "published",
+     "headline": "AI HAD A ROUGH YEAR: CHARACTER.AI WENT BANKRUPT AND OPENAI KILLED SORA, ATLAS AND MORE",
+     "score": 8,
+     "source": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+     "verdict": "PASS",
+     "review_summary": "Every claim in the headlines and caption matches the source: the Character.ai bankruptcy and $32M+ sale, the OpenAI shutdowns, the super app rollback, and the S&P 42% figure with its attribution. Only low-severity wording notes remain, and the format requirements are met.",
+     "issues_fixed": 9,
+     "media_id": "18085476917401968",
+     "permalink": "https://www.instagram.com/p/Dhp3u9GDYkz/",
+     "published_at": "2027-01-01T08:28:50.774317",
+     "likes": 0,
+     "comments": 0,
+     "ig_time": "2027-01-01T13:06:38+0000",
      "reach": 0,
      "saved": 0,
      "shares": 0,
      "views": 0,
      "total_interactions": 0
+    },
+    {
+     "date": "2027-01-01",
+     "post": "post_02",
+     "status": "approved",
+     "headline": "OPENAI'S AI REPORTEDLY SOLVED MATH'S BIGGEST PROBLEM, BUT EVEN TOP MATHEMATICIANS DON'T FULLY UNDERSTAND IT",
+     "score": 8,
+     "source": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+     "verdict": "PASS",
+     "review_summary": "The headlines and caption match the source, and the 'reportedly' hedge, the attributions and the Source line all hold. The only issues are low-severity wording points, and none of them needs a change before posting.",
+     "issues_fixed": 9,
+     "media_id": null,
+     "permalink": null,
+     "published_at": null
+    },
+    {
+     "date": "2027-01-01",
+     "post": "post_03",
+     "status": "approved",
+     "headline": "GOOGLE LAUNCHED AI CAMERA COACH ON THE PIXEL 10. NOW IT'S KILLING IT AFTER JUST OVER A YEAR",
+     "score": 7,
+     "source": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+     "verdict": "PASS",
+     "review_summary": "Every claim in the headlines and caption matches the source. Attribution is kept: the \"limited use\" reason is credited to Google's statement to Android Authority, and the trust question is credited to The Verge. The format requirements are met.",
+     "issues_fixed": 6,
+     "media_id": null,
+     "permalink": null,
+     "published_at": null
     },
     {
      "date": "2026-12-17",
@@ -1516,7 +1574,16 @@
      "published_at": "2026-12-23T13:56:48.297021",
      "likes": 1,
      "comments": 0,
-     "ig_time": "2026-12-23T18:56:40+0000"
+     "ig_time": "2026-12-23T18:56:40+0000",
+     "reach": 19,
+     "saved": 0,
+     "shares": 0,
+     "views": 25,
+     "total_interactions": 2,
+     "ig_reels_avg_watch_time": 6799,
+     "ig_reels_video_view_total_time": 142782,
+     "avg_watch_s": 6.8,
+     "watch_through": 0.18
     },
     {
      "date": "2026-12-24",
