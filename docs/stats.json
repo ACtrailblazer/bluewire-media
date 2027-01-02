@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T17:05-05:00",
+ "generated_at": "2027-01-02T08:21-05:00",
  "accounts": [
   {
    "id": "bluewire",
@@ -10,12 +10,11 @@
     "ok": true,
     "username": "bluewire.ai",
     "followers": 9,
-    "media_count": 36,
+    "media_count": 37,
     "notes": [
      "insights: Unsupported get request. Object with ID '18068878547799188' does not exist, cannot be loaded due to missing permissions,",
      "insights: Unsupported get request. Object with ID '18127824476083064' does not exist, cannot be loaded due to missing permissions,",
      "insights: Unsupported get request. Object with ID '18146507680619142' does not exist, cannot be loaded due to missing permissions,",
-     "post fields: ('Connection aborted.', ConnectionResetError(54, 'Connection reset by peer'))",
      "post fields: Unsupported get request. Object with ID '18068878547799188' does not exist, cannot be loaded due to missing permissions,",
      "post fields: Unsupported get request. Object with ID '18127824476083064' does not exist, cannot be loaded due to missing permissions,",
      "post fields: Unsupported get request. Object with ID '18146507680619142' does not exist, cannot be loaded due to missing permissions,"
@@ -116,6 +115,11 @@
      "date": "2027-01-01",
      "followers": 9,
      "media": 36
+    },
+    {
+     "date": "2027-01-02",
+     "followers": 9,
+     "media": 37
     }
    ],
    "runs": [
@@ -306,6 +310,14 @@
     {
      "date": "2027-01-01",
      "started": "Fri Jan  1 07:00:06 EST 2027",
+     "ok": true,
+     "exit": "0",
+     "made": 3,
+     "error": null
+    },
+    {
+     "date": "2027-01-02",
+     "started": "Sat Jan  2 07:01:01 EST 2027",
      "ok": true,
      "exit": "0",
      "made": 3,
@@ -1256,6 +1268,9 @@
      "media_id": "18352153846261357",
      "permalink": "https://www.instagram.com/p/DhfkXYvJHkC/",
      "published_at": "2026-12-28T08:06:50.735384",
+     "likes": 0,
+     "comments": 0,
+     "ig_time": "2026-12-28T13:05:05+0000",
      "reach": 6,
      "saved": 0,
      "shares": 0,
@@ -1417,7 +1432,7 @@
      "reach": 4,
      "saved": 0,
      "shares": 0,
-     "views": 12,
+     "views": 14,
      "total_interactions": 1
     },
     {
@@ -1439,7 +1454,7 @@
      "reach": 3,
      "saved": 0,
      "shares": 0,
-     "views": 5,
+     "views": 6,
      "total_interactions": 0
     },
     {
@@ -1502,10 +1517,10 @@
      "likes": 0,
      "comments": 0,
      "ig_time": "2027-01-01T17:08:36+0000",
-     "reach": 3,
+     "reach": 4,
      "saved": 0,
      "shares": 0,
-     "views": 12,
+     "views": 13,
      "total_interactions": 0
     },
     {
@@ -1524,11 +1539,61 @@
      "likes": 0,
      "comments": 0,
      "ig_time": "2027-01-01T22:05:24+0000",
+     "reach": 3,
+     "saved": 0,
+     "shares": 0,
+     "views": 9,
+     "total_interactions": 0
+    },
+    {
+     "date": "2027-01-02",
+     "post": "post_01",
+     "status": "published",
+     "headline": "ANTHROPIC SAYS CLAUDE ACCIDENTALLY SENT CHAT TITLES AND LOCATION TO A THIRD PARTY FOR 2+ YEARS",
+     "score": 8,
+     "source": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+     "verdict": "PASS",
+     "review_summary": "The headlines and caption match the source. The hedges (\"says\", \"may\", \"assured\", \"plans\") are kept, and the dates, the all-plans claim and the Sift description are accurate. There is no time-sensitive wording, and the format is correct: Source line, sign-off, 5 hashtags.",
+     "issues_fixed": 3,
+     "media_id": "18110798210420148",
+     "permalink": "https://www.instagram.com/p/DhscDxXjWmc/",
+     "published_at": "2027-01-02T08:17:23.610559",
+     "likes": 0,
+     "comments": 0,
+     "ig_time": "2027-01-02T13:02:33+0000",
      "reach": 0,
      "saved": 0,
      "shares": 0,
      "views": 0,
      "total_interactions": 0
+    },
+    {
+     "date": "2027-01-02",
+     "post": "post_02",
+     "status": "approved",
+     "headline": "A HACKER MAY HAVE ACCESSED PRIVATE AI RECORDINGS. PLAUD WON'T SAY HOW MANY PEOPLE WERE HIT",
+     "score": 7,
+     "source": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+     "verdict": "PASS",
+     "review_summary": "Every claim matches the source, and the hedges ('Plaud says', 'may have passed') are kept. Only low-severity style notes remain, so it is publishable as is.",
+     "issues_fixed": 8,
+     "media_id": null,
+     "permalink": null,
+     "published_at": null
+    },
+    {
+     "date": "2027-01-02",
+     "post": "post_03",
+     "status": "approved",
+     "headline": "HACKERS STOLE CODE FROM TWO RECENT GEMINI MODELS OVER CHRISTMAS. NOW THE FBI IS REPORTEDLY INVESTIGATING",
+     "score": 7,
+     "source": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+     "verdict": "PASS",
+     "review_summary": "Almost everything matches the source, and the hedges on the FBI and the weights speculation are intact. Slide 4 turns Google's \"no signs of unauthorized access\" into the flat claim that no user data \"was touched\", so it needs a hedge.",
+     "issues_fixed": 10,
+     "media_id": null,
+     "permalink": null,
+     "published_at": null
     },
     {
      "date": "2026-12-17",
@@ -1545,13 +1610,13 @@
      "likes": 4,
      "comments": 0,
      "ig_time": "2026-12-17T20:48:54+0000",
-     "reach": 165,
+     "reach": 166,
      "saved": 0,
      "shares": 6,
-     "views": 193,
+     "views": 194,
      "total_interactions": 12,
-     "ig_reels_avg_watch_time": 9071,
-     "ig_reels_video_view_total_time": 1605680
+     "ig_reels_avg_watch_time": 9025,
+     "ig_reels_video_view_total_time": 1606592
     },
     {
      "date": "2026-12-21",
